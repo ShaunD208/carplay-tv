@@ -17638,20 +17638,6 @@
     "display_category": "Documentary"
   },
   {
-    "name": "TruBlu Crime Channel",
-    "normalized_name": "trublucrimechannel",
-    "group": "Documentary",
-    "logo": "https://images.sr.roku.com/idType/roku-trc/context/trc/id/aee4056540505e84a2196b4d2263b745/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1695170771746_Image_HUD_1_Misael_Caraballo.png",
-    "tvg_id": "aee4056540505e84a2196b4d2263b745",
-    "primary": {
-      "source": "Roku",
-      "url": "https://jmp2.uk/rok-aee4056540505e84a2196b4d2263b745.m3u8"
-    },
-    "fallbacks": [],
-    "original_group": "Documentary",
-    "display_category": "Documentary"
-  },
-  {
     "name": "Space Live",
     "normalized_name": "spacelive",
     "group": "Educational",
@@ -19110,29 +19096,6 @@
       "url": "https://jmp2.uk/rok-f04f8db430242735a3270d72f0091a73.m3u8"
     },
     "fallbacks": [],
-    "original_group": "TV & Entertainment",
-    "display_category": "TV"
-  },
-  {
-    "name": "Paternity Court",
-    "normalized_name": "paternitycourt",
-    "group": "TV & Entertainment",
-    "logo": "https://images.sr.roku.com/idType/roku-trc/context/trc/id/ce8a61a75e94b71f52ad51ed92b1ec65/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1749753178405_PaternityCourt_HUDLogo_Centered_260x147.png",
-    "tvg_id": "ce8a61a75e94b71f52ad51ed92b1ec65",
-    "primary": {
-      "source": "Roku",
-      "url": "https://jmp2.uk/rok-ce8a61a75e94b71f52ad51ed92b1ec65.m3u8"
-    },
-    "fallbacks": [
-      {
-        "source": "Plex",
-        "name": "Paternity Court",
-        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6876f82754325376973fd316/?X-Plex-Token=Y48dEsANQ67syzJqQ3z_",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b4108fe4-e876-41a3-904d-39148f3e2e30/PaternityCourt_logo_dark_-_Carl_HoffelderRDX.png",
-        "group": "United States",
-        "tvg_id": "6a1610bebdf296985fd95603-6876f82754325376973fd316"
-      }
-    ],
     "original_group": "TV & Entertainment",
     "display_category": "TV"
   },
@@ -23022,6 +22985,20 @@
     "fallbacks": [],
     "original_group": "United States",
     "display_category": "Sci-Fi & Horror"
+  },
+  {
+    "name": "Paternity Court",
+    "normalized_name": "paternitycourt",
+    "group": "United States",
+    "logo": "https://provider-static.plex.tv/epg/cms/production/b4108fe4-e876-41a3-904d-39148f3e2e30/PaternityCourt_logo_dark_-_Carl_HoffelderRDX.png",
+    "tvg_id": "6a1610bebdf296985fd95603-6876f82754325376973fd316",
+    "primary": {
+      "source": "Plex",
+      "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6876f82754325376973fd316/?X-Plex-Token=Y48dEsANQ67syzJqQ3z_"
+    },
+    "fallbacks": [],
+    "original_group": "United States",
+    "display_category": "Crime"
   },
   {
     "name": "PBS Retro",

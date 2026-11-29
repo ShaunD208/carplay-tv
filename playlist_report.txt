@@ -22,10 +22,10 @@ Alternate feeds retained: 141
 
 Roku
 ----
-Raw channels: 259
+Raw channels: 257
 Non-English filtered: 16
-English candidates: 243
-New unique channels added: 161
+English candidates: 241
+New unique channels added: 159
 Alternate feeds retained: 82
 
 Tubi
@@ -41,8 +41,8 @@ Plex
 Raw channels: 702
 Non-English filtered: 18
 English candidates: 684
-New unique channels added: 321
-Alternate feeds retained: 363
+New unique channels added: 322
+Alternate feeds retained: 362
 
 ================================================================
 LANGUAGE FILTER SUMMARY
@@ -141,26 +141,26 @@ Plex: 18
 MASTER PLAYLIST SUMMARY
 ================================================================
 
-Total upstream entries: 2190
+Total upstream entries: 2188
 Non-English entries filtered: 120
-Final unique English-focused channels: 1360
-Alternate feeds retained: 709
-Channels with fallback feeds: 467
+Final unique English-focused channels: 1359
+Alternate feeds retained: 708
+Channels with fallback feeds: 466
 Known-dead primaries promoted: 0
 Known-dead channels removed: 1
 
 Primary channels by source:
   Samsung: 552
   Pluto: 277
-  Roku: 160
+  Roku: 158
   Tubi: 50
-  Plex: 321
+  Plex: 322
 
 Top categories:
-  United States: 321
+  United States: 322
   Comedy: 62
-  TV & Entertainment: 59
   Kids: 58
+  TV & Entertainment: 58
   Movies: 55
   Music: 54
   Sports & Outdoors: 53
@@ -196,7 +196,7 @@ Top categories:
   Anime: 7
   Entertainment: 7
   Competition Reality: 6
-  Documentary: 6
+  Season's Greetings: 5
 
 ================================================================
 SERVER-SIDE VALIDATION SAMPLE
@@ -265,7 +265,7 @@ Server fail: 0
   Manifest reachable and appears to be HLS
 [server-pass] Roku - FilmRise True Crime
   Manifest reachable and appears to be HLS
-[server-pass] Roku - Space Live
+[server-pass] Roku - This Old House Classic
   Manifest reachable and appears to be HLS
 [server-pass] Roku - ABC7 Sarasota
   Manifest reachable and appears to be HLS
@@ -275,9 +275,9 @@ Server fail: 0
   Manifest reachable and appears to be HLS
 [server-pass] Roku - Azteca Internacional
   Manifest reachable and appears to be HLS
-[server-pass] Roku - FilmRise Creators
+[server-pass] Roku - FilmRise Classic TV
   Manifest reachable and appears to be HLS
-[server-pass] Roku - Life with Derek
+[server-pass] Roku - Latinus
   Manifest reachable and appears to be HLS
 [server-pass] Roku - The Graham Norton Show
   Manifest reachable and appears to be HLS
@@ -313,17 +313,17 @@ Server fail: 0
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Cosmic Frontiers
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Fifth Gear (UK)
+[server-pass] Plex - Fight Network
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Great British Menu
+[server-pass] Plex - Greatest Holiday Hits
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Jade Fever
+[server-pass] Plex - Journy
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Mi Casa
   Manifest reachable and appears to be HLS
-[server-pass] Plex - PickleTV
+[server-pass] Plex - Perform by Lifetime
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Silent Witness|New Tricks
+[server-pass] Plex - Shout! Movies
   Manifest reachable and appears to be HLS
 [server-pass] Plex - The Bold and the Beautiful
   Manifest reachable and appears to be HLS
@@ -337,7 +337,7 @@ V4 NORMALIZED CATEGORY SUMMARY
 ================================================================
 
 Display taxonomy: 21 CarPlay categories
-Channels categorized: 1360
+Channels categorized: 1359
 Generic categories recovered from fallback metadata: 0
 United States display category: 0
 
@@ -345,9 +345,9 @@ United States display category: 0
   Local News: 22
   Sports: 138
   Movies: 76
-  TV: 157
+  TV: 156
   Comedy: 66
-  Crime: 72
+  Crime: 73
   Reality: 104
   Classics: 44
   Sci-Fi & Horror: 56
@@ -357,7 +357,7 @@ United States display category: 0
   Lifestyle: 58
   Nature & Travel: 19
   History & Science: 56
-  Documentary: 7
+  Documentary: 6
   Anime: 22
   Game Shows: 30
   Westerns: 12
@@ -507,9 +507,9 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
 FINAL ENGLISH-ONLY CLEANUP
 ================================================================
 
-Channels before final cleanup: 1360
+Channels before final cleanup: 1359
 Clearly non-English channels removed: 28
-Final English-focused channels: 1332
+Final English-focused channels: 1331
 
 Removed by primary source:
   Plex: 10
@@ -559,16 +559,16 @@ Custom channels added: 1
 EPG / NOW PLAYING SUMMARY
 ================================================================
 
-Master channels: 1333
-Channels with guide data: 1021
-Channels without guide data: 312
+Master channels: 1332
+Channels with guide data: 1019
+Channels without guide data: 313
 Channels using fallback-provider guide identity: 0
 Guide window: 3 hours past through 36 hours future
 
-Samsung: 551/551 IDs matched; 4729 programmes
-Pluto: 418/418 IDs matched; 8619 programmes
-Roku: 227/227 IDs matched; 10971 programmes
-Tubi: 168/168 IDs matched; 7772 programmes
+Samsung: 551/551 IDs matched; 4680 programmes
+Pluto: 418/418 IDs matched; 7077 programmes
+Roku: 225/225 IDs matched; 10780 programmes
+Tubi: 168/168 IDs matched; 7780 programmes
 Plex: 0/667 IDs matched; 0 programmes
 
 Sample channels without guide data:
