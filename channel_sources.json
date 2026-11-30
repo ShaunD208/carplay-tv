@@ -17260,20 +17260,6 @@
     "display_category": "Comedy"
   },
   {
-    "name": "FilmRise Food",
-    "normalized_name": "filmrisefood",
-    "group": "Cooking",
-    "logo": "https://images.sr.roku.com/idType/roku-trc/context/trc/id/22d9d1cb36e855a2b40ba752313a50d9/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1766158215733_RokuChannel_FilmRiseFood_HUD_Logo_260x147.png",
-    "tvg_id": "22d9d1cb36e855a2b40ba752313a50d9",
-    "primary": {
-      "source": "Roku",
-      "url": "https://jmp2.uk/rok-22d9d1cb36e855a2b40ba752313a50d9.m3u8"
-    },
-    "fallbacks": [],
-    "original_group": "Cooking",
-    "display_category": "Food & Home"
-  },
-  {
     "name": "Hell's Kitchen | Kitchen Nightmares",
     "normalized_name": "hellskitchenkitchennightmares",
     "group": "Cooking",
@@ -17453,29 +17439,6 @@
     "display_category": "Crime"
   },
   {
-    "name": "Misterios sin resolver",
-    "normalized_name": "misteriossinresolver",
-    "group": "Crime",
-    "logo": "https://images.sr.roku.com/idType/roku-trc/context/trc/id/f2bbfc9566f9519aad982aea41b95f83/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1673454073290_FilmRise_Misterios_SinResolver_HUDlogo_260x147.png",
-    "tvg_id": "f2bbfc9566f9519aad982aea41b95f83",
-    "primary": {
-      "source": "Roku",
-      "url": "https://jmp2.uk/rok-f2bbfc9566f9519aad982aea41b95f83.m3u8"
-    },
-    "fallbacks": [
-      {
-        "source": "Plex",
-        "name": "Misterios sin Resolver",
-        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64d79408e5f67b0fab47ff24/?X-Plex-Token=Y48dEsANQ67syzJqQ3z_",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f6a0825c-3f05-421a-a733-f5eb53c37f2a/Plex_FilmRise_MisteriosSinResolver_White_Logo.png",
-        "group": "United States",
-        "tvg_id": "6a1610bebdf296985fd95603-64d79408e5f67b0fab47ff24"
-      }
-    ],
-    "original_group": "Crime",
-    "display_category": "Crime"
-  },
-  {
     "name": "Real Crime",
     "normalized_name": "realcrime",
     "group": "Crime",
@@ -17634,6 +17597,20 @@
         "tvg_id": "6a1610bebdf296985fd95603-6a8767b6c0e9ea735da07fd9"
       }
     ],
+    "original_group": "Documentary",
+    "display_category": "Documentary"
+  },
+  {
+    "name": "TruBlu Crime Channel",
+    "normalized_name": "trublucrimechannel",
+    "group": "Documentary",
+    "logo": "https://images.sr.roku.com/idType/roku-trc/context/trc/id/aee4056540505e84a2196b4d2263b745/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1695170771746_Image_HUD_1_Misael_Caraballo.png",
+    "tvg_id": "aee4056540505e84a2196b4d2263b745",
+    "primary": {
+      "source": "Roku",
+      "url": "https://jmp2.uk/rok-aee4056540505e84a2196b4d2263b745.m3u8"
+    },
+    "fallbacks": [],
     "original_group": "Documentary",
     "display_category": "Documentary"
   },
@@ -18690,37 +18667,6 @@
     "display_category": "TV"
   },
   {
-    "name": "FilmRise Black TV",
-    "normalized_name": "filmriseblacktv",
-    "group": "TV & Entertainment",
-    "logo": "https://images.sr.roku.com/idType/roku-trc/context/trc/id/885d5897052b53709a83c4947174cd09/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1766158148154_RokuChannel_FilmRiseBlackTV_HUD_Logo_260x147.png",
-    "tvg_id": "885d5897052b53709a83c4947174cd09",
-    "primary": {
-      "source": "Roku",
-      "url": "https://jmp2.uk/rok-885d5897052b53709a83c4947174cd09.m3u8"
-    },
-    "fallbacks": [
-      {
-        "source": "Tubi",
-        "name": "FilmRise Black TV",
-        "url": "https://live-manifest.production-public.tubi.io/live/da01f337-3ba0-4b43-b675-b0f155153fb0/playlist.m3u8",
-        "logo": "https://canvas-lb.tubitv.com/opts/Z2AeXHgr1_Uk2Q==/4468b551-1132-4849-a8ad-ae5c839ea93f/CHgQeDoFMS4xLjlAAQ==",
-        "group": "Fast Tubi",
-        "tvg_id": "692087"
-      },
-      {
-        "source": "Plex",
-        "name": "FilmRise Black TV",
-        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69332d894b745570462f3cc4/?X-Plex-Token=Y48dEsANQ67syzJqQ3z_",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/ce16505a-9d8a-44a7-93c1-fcb84695d7ed/channel_logo_1500x1000_WHT.png",
-        "group": "United States",
-        "tvg_id": "6a1610bebdf296985fd95603-69332d894b745570462f3cc4"
-      }
-    ],
-    "original_group": "TV & Entertainment",
-    "display_category": "TV"
-  },
-  {
     "name": "FilmRise British TV",
     "normalized_name": "filmrisebritishtv",
     "group": "TV & Entertainment",
@@ -19100,6 +19046,29 @@
     "display_category": "TV"
   },
   {
+    "name": "Paternity Court",
+    "normalized_name": "paternitycourt",
+    "group": "TV & Entertainment",
+    "logo": "https://images.sr.roku.com/idType/roku-trc/context/trc/id/ce8a61a75e94b71f52ad51ed92b1ec65/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1749753178405_PaternityCourt_HUDLogo_Centered_260x147.png",
+    "tvg_id": "ce8a61a75e94b71f52ad51ed92b1ec65",
+    "primary": {
+      "source": "Roku",
+      "url": "https://jmp2.uk/rok-ce8a61a75e94b71f52ad51ed92b1ec65.m3u8"
+    },
+    "fallbacks": [
+      {
+        "source": "Plex",
+        "name": "Paternity Court",
+        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6876f82754325376973fd316/?X-Plex-Token=Y48dEsANQ67syzJqQ3z_",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/b4108fe4-e876-41a3-904d-39148f3e2e30/PaternityCourt_logo_dark_-_Carl_HoffelderRDX.png",
+        "group": "United States",
+        "tvg_id": "6a1610bebdf296985fd95603-6876f82754325376973fd316"
+      }
+    ],
+    "original_group": "TV & Entertainment",
+    "display_category": "TV"
+  },
+  {
     "name": "Penn & Teller: Fool Us",
     "normalized_name": "pennandtellerfoolus",
     "group": "TV & Entertainment",
@@ -19424,20 +19393,6 @@
     "display_category": "TV"
   },
   {
-    "name": "ÚNICA TV",
-    "normalized_name": "nicatv",
-    "group": "TV & Entertainment",
-    "logo": "https://images.sr.roku.com/idType/roku-trc/context/trc/id/427be38e736e5c6e92bd1cec086e941a/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1763491674042_LOGO_uNICATV-HUD-HORIZONTALefefef.png",
-    "tvg_id": "427be38e736e5c6e92bd1cec086e941a",
-    "primary": {
-      "source": "Roku",
-      "url": "https://jmp2.uk/rok-427be38e736e5c6e92bd1cec086e941a.m3u8"
-    },
-    "fallbacks": [],
-    "original_group": "TV & Entertainment",
-    "display_category": "TV"
-  },
-  {
     "name": "Weathernation",
     "normalized_name": "weathernation",
     "group": "Weather",
@@ -19706,6 +19661,29 @@
     "display_category": "Reality"
   },
   {
+    "name": "FilmRise Black TV",
+    "normalized_name": "filmriseblacktv",
+    "group": "Fast Tubi",
+    "logo": "https://canvas-lb.tubitv.com/opts/Z2AeXHgr1_Uk2Q==/4468b551-1132-4849-a8ad-ae5c839ea93f/CHgQeDoFMS4xLjlAAQ==",
+    "tvg_id": "692087",
+    "primary": {
+      "source": "Tubi",
+      "url": "https://live-manifest.production-public.tubi.io/live/da01f337-3ba0-4b43-b675-b0f155153fb0/playlist.m3u8"
+    },
+    "fallbacks": [
+      {
+        "source": "Plex",
+        "name": "FilmRise Black TV",
+        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69332d894b745570462f3cc4/?X-Plex-Token=Y48dEsANQ67syzJqQ3z_",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/ce16505a-9d8a-44a7-93c1-fcb84695d7ed/channel_logo_1500x1000_WHT.png",
+        "group": "United States",
+        "tvg_id": "6a1610bebdf296985fd95603-69332d894b745570462f3cc4"
+      }
+    ],
+    "original_group": "Fast Tubi",
+    "display_category": "Movies"
+  },
+  {
     "name": "FilmRise Horror",
     "normalized_name": "filmrisehorror",
     "group": "Fast Tubi",
@@ -19737,6 +19715,34 @@
     "primary": {
       "source": "Tubi",
       "url": "https://live-manifest.production-public.tubi.io/live/7d346182-3c47-4c64-b8d6-cca75b5c8cd7/playlist.m3u8"
+    },
+    "fallbacks": [],
+    "original_group": "Fast Tubi",
+    "display_category": "Local News"
+  },
+  {
+    "name": "FOX LOCAL Phoenix",
+    "normalized_name": "foxlocalphoenix",
+    "group": "Fast Tubi",
+    "logo": "https://canvas-lb.tubitv.com/opts/TWKr26m0q-5pKw==/f1c7b2b6-a6fc-4170-b184-98eb8d595748/CHgQeDoFMS4xLjlAAQ==",
+    "tvg_id": "555111",
+    "primary": {
+      "source": "Tubi",
+      "url": "https://live-manifest.production-public.tubi.io/live/550174b5-d648-4873-a079-fb603d9f7c3d/playlist.m3u8"
+    },
+    "fallbacks": [],
+    "original_group": "Fast Tubi",
+    "display_category": "Local News"
+  },
+  {
+    "name": "FOX LOCAL Seattle",
+    "normalized_name": "foxlocalseattle",
+    "group": "Fast Tubi",
+    "logo": "https://canvas-lb.tubitv.com/opts/Zr0DzK4YmPx3rw==/169ebadc-ee9a-4c7e-83a3-9f7af89477de/CHgQeDoFMS4xLjlAAQ==",
+    "tvg_id": "555107",
+    "primary": {
+      "source": "Tubi",
+      "url": "https://live-manifest.production-public.tubi.io/live/fdd0bcb7-3d02-4e58-ba10-27dba410ab83/playlist.m3u8"
     },
     "fallbacks": [],
     "original_group": "Fast Tubi",
@@ -19933,28 +19939,84 @@
     "display_category": "Other"
   },
   {
-    "name": "KCCI Very Iowa Des Moines 8",
-    "normalized_name": "kcciveryiowadesmoines8",
+    "name": "KGTV San Diego ABC10",
+    "normalized_name": "kgtvsandiegoabc10",
     "group": "Fast Tubi",
-    "logo": "https://canvas-lb.tubitv.com/opts/riE9GYh_sl5TWg==/14d79fa8-04ea-4a04-9c57-22dca8e2851c/CHgQeDoFMS4xLjlAAQ==",
-    "tvg_id": "603907",
+    "logo": "https://canvas-lb.tubitv.com/opts/usfnfInlWAt3WA==/29a81952-02f7-4dd9-9aa9-8bb368d1b5c7/CHgQeDoFMS4xLjlAAQ==",
+    "tvg_id": "603170",
     "primary": {
       "source": "Tubi",
-      "url": "https://live-manifest.production-public.tubi.io/live/03361ae2-95b5-411f-b0cc-2721486cb734/playlist.m3u8"
+      "url": "https://live-manifest.production-public.tubi.io/live/8583b8e3-d4ff-4cba-8b8e-31cbd5f3d48c/playlist.m3u8"
     },
     "fallbacks": [],
     "original_group": "Fast Tubi",
     "display_category": "Other"
   },
   {
-    "name": "KMTV 3 News Omaha",
-    "normalized_name": "kmtv3newsomaha",
+    "name": "KGUN 9 Tucson News",
+    "normalized_name": "kgun9tucsonnews",
     "group": "Fast Tubi",
-    "logo": "https://canvas-lb.tubitv.com/opts/CNGMUuU8KsqP8g==/b4f8a8e0-d44c-480c-b6e6-2781bc0f2f69/CHgQeDoFMS4xLjlAAQ==",
-    "tvg_id": "687448",
+    "logo": "https://canvas-lb.tubitv.com/opts/ynN2O3SllpuI0A==/d60ddc8d-83d2-4392-ab76-e8be5561fdc6/CHgQeDoFMS4xLjlAAQ==",
+    "tvg_id": "689270",
     "primary": {
       "source": "Tubi",
-      "url": "https://live-manifest.production-public.tubi.io/live/4955ee1f-cb35-4678-a5ee-28a3fa3c8e86/playlist.m3u8"
+      "url": "https://live-manifest.production-public.tubi.io/live/2ac95634-f596-4e16-9806-c1e6388c9085/playlist.m3u8"
+    },
+    "fallbacks": [],
+    "original_group": "Fast Tubi",
+    "display_category": "News"
+  },
+  {
+    "name": "KING Seattle 5",
+    "normalized_name": "kingseattle5",
+    "group": "Fast Tubi",
+    "logo": "https://canvas-lb.tubitv.com/opts/5DMV71RDP26ObQ==/b2b6d025-79ac-4b66-a34e-486ba4694c94/CHgQeDoFMS4xLjlAAQ==",
+    "tvg_id": "644786",
+    "primary": {
+      "source": "Tubi",
+      "url": "https://live-manifest.production-public.tubi.io/live/287ffc3b-2802-483c-b10a-0a0da4cc6800/playlist.m3u8"
+    },
+    "fallbacks": [],
+    "original_group": "Fast Tubi",
+    "display_category": "Other"
+  },
+  {
+    "name": "KNXV Arizona ABC15",
+    "normalized_name": "knxvarizonaabc15",
+    "group": "Fast Tubi",
+    "logo": "https://canvas-lb.tubitv.com/opts/OFD_TwGsQ0uRMg==/6b95d864-7476-45c3-a0b7-7865dfaf97e6/CHgQeDoFMS4xLjlAAQ==",
+    "tvg_id": "603169",
+    "primary": {
+      "source": "Tubi",
+      "url": "https://live-manifest.production-public.tubi.io/live/462595d7-4dcc-4676-b548-f85fc1b29abd/playlist.m3u8"
+    },
+    "fallbacks": [],
+    "original_group": "Fast Tubi",
+    "display_category": "Other"
+  },
+  {
+    "name": "KOAT Very New Mexico 7",
+    "normalized_name": "koatverynewmexico7",
+    "group": "Fast Tubi",
+    "logo": "https://canvas-lb.tubitv.com/opts/_HFh9DlEqVUCNQ==/204e1438-d8f9-48ab-b48f-3395f0d00574/CHgQeDoFMS4xLjlAAQ==",
+    "tvg_id": "603911",
+    "primary": {
+      "source": "Tubi",
+      "url": "https://live-manifest.production-public.tubi.io/live/707fbf11-8f31-471d-aa46-9c0514588e65/playlist.m3u8"
+    },
+    "fallbacks": [],
+    "original_group": "Fast Tubi",
+    "display_category": "Local News"
+  },
+  {
+    "name": "KPNX Phoenix 12 News",
+    "normalized_name": "kpnxphoenix12news",
+    "group": "Fast Tubi",
+    "logo": "https://canvas-lb.tubitv.com/opts/AQmHlqD2DW_w9g==/b76eb6a0-df6b-4688-b5f8-de1a2a23430d/CHgQeDoFMS4xLjlAAQ==",
+    "tvg_id": "646485",
+    "primary": {
+      "source": "Tubi",
+      "url": "https://live-manifest.production-public.tubi.io/live/68c66ccb-444f-46d4-bcbf-37511338b170/playlist.m3u8"
     },
     "fallbacks": [],
     "original_group": "Fast Tubi",
@@ -22693,6 +22755,20 @@
     "display_category": "History & Science"
   },
   {
+    "name": "Misterios sin Resolver",
+    "normalized_name": "misteriossinresolver",
+    "group": "United States",
+    "logo": "https://provider-static.plex.tv/epg/cms/production/f6a0825c-3f05-421a-a733-f5eb53c37f2a/Plex_FilmRise_MisteriosSinResolver_White_Logo.png",
+    "tvg_id": "6a1610bebdf296985fd95603-64d79408e5f67b0fab47ff24",
+    "primary": {
+      "source": "Plex",
+      "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64d79408e5f67b0fab47ff24/?X-Plex-Token=Y48dEsANQ67syzJqQ3z_"
+    },
+    "fallbacks": [],
+    "original_group": "United States",
+    "display_category": "Other"
+  },
+  {
     "name": "Modern Innovations by History",
     "normalized_name": "moderninnovationsbyhistory",
     "group": "United States",
@@ -22985,20 +23061,6 @@
     "fallbacks": [],
     "original_group": "United States",
     "display_category": "Sci-Fi & Horror"
-  },
-  {
-    "name": "Paternity Court",
-    "normalized_name": "paternitycourt",
-    "group": "United States",
-    "logo": "https://provider-static.plex.tv/epg/cms/production/b4108fe4-e876-41a3-904d-39148f3e2e30/PaternityCourt_logo_dark_-_Carl_HoffelderRDX.png",
-    "tvg_id": "6a1610bebdf296985fd95603-6876f82754325376973fd316",
-    "primary": {
-      "source": "Plex",
-      "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6876f82754325376973fd316/?X-Plex-Token=Y48dEsANQ67syzJqQ3z_"
-    },
-    "fallbacks": [],
-    "original_group": "United States",
-    "display_category": "Crime"
   },
   {
     "name": "PBS Retro",

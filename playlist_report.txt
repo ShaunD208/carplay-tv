@@ -22,27 +22,27 @@ Alternate feeds retained: 141
 
 Roku
 ----
-Raw channels: 257
+Raw channels: 254
 Non-English filtered: 16
-English candidates: 241
-New unique channels added: 159
+English candidates: 238
+New unique channels added: 156
 Alternate feeds retained: 82
 
 Tubi
 ----
-Raw channels: 176
+Raw channels: 182
 Non-English filtered: 3
-English candidates: 173
-New unique channels added: 50
-Alternate feeds retained: 123
+English candidates: 179
+New unique channels added: 57
+Alternate feeds retained: 122
 
 Plex
 ----
 Raw channels: 702
 Non-English filtered: 18
 English candidates: 684
-New unique channels added: 322
-Alternate feeds retained: 362
+New unique channels added: 323
+Alternate feeds retained: 361
 
 ================================================================
 LANGUAGE FILTER SUMMARY
@@ -141,31 +141,31 @@ Plex: 18
 MASTER PLAYLIST SUMMARY
 ================================================================
 
-Total upstream entries: 2188
+Total upstream entries: 2191
 Non-English entries filtered: 120
-Final unique English-focused channels: 1359
-Alternate feeds retained: 708
-Channels with fallback feeds: 466
+Final unique English-focused channels: 1364
+Alternate feeds retained: 706
+Channels with fallback feeds: 465
 Known-dead primaries promoted: 0
 Known-dead channels removed: 1
 
 Primary channels by source:
   Samsung: 552
   Pluto: 277
-  Roku: 158
-  Tubi: 50
-  Plex: 322
+  Roku: 155
+  Tubi: 57
+  Plex: 323
 
 Top categories:
-  United States: 322
+  United States: 323
   Comedy: 62
   Kids: 58
-  TV & Entertainment: 58
+  Fast Tubi: 57
+  TV & Entertainment: 56
   Movies: 55
   Music: 54
   Sports & Outdoors: 53
-  Fast Tubi: 50
-  Crime: 46
+  Crime: 45
   Action & Drama: 43
   Home & Food: 40
   Reality TV: 38
@@ -196,7 +196,7 @@ Top categories:
   Anime: 7
   Entertainment: 7
   Competition Reality: 6
-  Season's Greetings: 5
+  Documentary: 6
 
 ================================================================
 SERVER-SIDE VALIDATION SAMPLE
@@ -271,39 +271,39 @@ Server fail: 0
   Manifest reachable and appears to be HLS
 [server-pass] Roku - Like Nastya
   Manifest reachable and appears to be HLS
-[server-pass] Roku - FUEL TV
+[server-pass] Roku - FreeTV Clásico
   Manifest reachable and appears to be HLS
-[server-pass] Roku - Azteca Internacional
+[server-pass] Roku - AYM Sports 3 USA
   Manifest reachable and appears to be HLS
 [server-pass] Roku - FilmRise Classic TV
   Manifest reachable and appears to be HLS
-[server-pass] Roku - Latinus
+[server-pass] Roku - Life with Derek
   Manifest reachable and appears to be HLS
-[server-pass] Roku - The Graham Norton Show
+[server-pass] Roku - The Ed Sullivan Show
   Manifest reachable and appears to be HLS
 [server-pass] Roku - Weathernation
   Manifest reachable and appears to be HLS
 [server-pass] Tubi - ACCDN
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - Cine EstrellaTV
+[server-pass] Tubi - Classic Cinema
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - Deal or No Deal USA
+[server-pass] Tubi - Def Jam
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - Family Unscripted
+[server-pass] Tubi - FilmRise Black TV
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - FOX Sports on Tubi
+[server-pass] Tubi - FOX LOCAL Washington DC
   Manifest reachable and appears to be HLS
 [server-pass] Tubi - Gordon Ramsay
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - Jubilee
+[server-pass] Tubi - KGTV San Diego ABC10
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - Lucha Plus
+[server-pass] Tubi - KPNX Phoenix 12 News
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - Paws & Claws
+[server-pass] Tubi - NHL
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - The Biggest Loser
+[server-pass] Tubi - Sweet Escapes
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - Travel + Adventure
+[server-pass] Tubi - theGrio
   Manifest reachable and appears to be HLS
 [server-pass] Tubi - Welcome Home
   Manifest reachable and appears to be HLS
@@ -311,13 +311,13 @@ Server fail: 0
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Bizaar
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Cosmic Frontiers
+[server-pass] Plex - Court TV Legendary Trials
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Fight Network
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Greatest Holiday Hits
+[server-pass] Plex - Great British Menu
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Journy
+[server-pass] Plex - Jade Fever
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Mi Casa
   Manifest reachable and appears to be HLS
@@ -325,7 +325,7 @@ Server fail: 0
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Shout! Movies
   Manifest reachable and appears to be HLS
-[server-pass] Plex - The Bold and the Beautiful
+[server-pass] Plex - That Girl
   Manifest reachable and appears to be HLS
 [server-pass] Plex - True History
   Manifest reachable and appears to be HLS
@@ -337,37 +337,37 @@ V4 NORMALIZED CATEGORY SUMMARY
 ================================================================
 
 Display taxonomy: 21 CarPlay categories
-Channels categorized: 1359
+Channels categorized: 1364
 Generic categories recovered from fallback metadata: 0
 United States display category: 0
 
-  News: 56
-  Local News: 22
+  News: 57
+  Local News: 25
   Sports: 138
-  Movies: 76
-  TV: 156
+  Movies: 78
+  TV: 154
   Comedy: 66
-  Crime: 73
+  Crime: 71
   Reality: 104
   Classics: 44
   Sci-Fi & Horror: 56
   Kids: 73
   Music: 85
-  Food & Home: 75
+  Food & Home: 74
   Lifestyle: 58
   Nature & Travel: 19
   History & Science: 56
-  Documentary: 6
+  Documentary: 7
   Anime: 22
   Game Shows: 30
   Westerns: 12
-  Other: 132
+  Other: 135
 
 ================================================================
 V4 OTHER CHANNEL AUDIT
 ================================================================
 
-Unresolved Other channels: 132
+Unresolved Other channels: 135
 Remaining entries are intentionally left unresolved rather than forcing a low-confidence category.
 
   Crackling Fireplace | source=Pluto | original=Season's Greetings | useful=Season's Greetings
@@ -385,7 +385,9 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   In the Garage | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Jesser | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Jubilee | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KCCI Very Iowa Des Moines 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KGTV San Diego ABC10 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KING Seattle 5 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KNXV Arizona ABC15 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Love & Marriage | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Lucha Plus | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   MADtv | source=Tubi | original=Fast Tubi | useful=Fast Tubi
@@ -456,6 +458,7 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   McLeods Daughters | source=Plex | original=United States | useful=United States
   Mera Mera TV | source=Plex | original=United States | useful=United States
   Mi Casa | source=Plex | original=United States | useful=United States
+  Misterios sin Resolver | source=Plex | original=United States | useful=United States
   More U | source=Plex | original=United States | useful=United States
   Mysteria | source=Plex | original=United States | useful=United States
   Nolly Africa HD | source=Plex | original=United States | useful=United States
@@ -507,13 +510,13 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
 FINAL ENGLISH-ONLY CLEANUP
 ================================================================
 
-Channels before final cleanup: 1359
+Channels before final cleanup: 1364
 Clearly non-English channels removed: 28
-Final English-focused channels: 1331
+Final English-focused channels: 1336
 
 Removed by primary source:
-  Plex: 10
-  Roku: 14
+  Plex: 11
+  Roku: 13
   Samsung: 1
   Tubi: 3
 
@@ -528,7 +531,6 @@ Removed channels:
   ViX Lo Mejor de Liga MX | source=Roku | original=Sports
   Azteca Internacional | source=Roku | original=TV & Entertainment
   Canal ViX | source=Roku | original=TV & Entertainment
-  FilmRise Películas Gratis | source=Roku | original=TV & Entertainment
   Novelísima | source=Roku | original=TV & Entertainment
   ViX Grandes Parejas | source=Roku | original=TV & Entertainment
   ViX Jajaja | source=Roku | original=TV & Entertainment
@@ -541,6 +543,7 @@ Removed channels:
   Canela.TV Deportes | source=Plex | original=United States
   Canela.TV Hollywood y Más | source=Plex | original=United States
   Cine Romántico | source=Plex | original=United States
+  FilmRise Películas Gratis | source=Plex | original=United States
   Gata Salvaje | source=Plex | original=United States
   Grjngo - Películas Del Oeste | source=Plex | original=United States
   Novelisima | source=Plex | original=United States
@@ -559,16 +562,16 @@ Custom channels added: 1
 EPG / NOW PLAYING SUMMARY
 ================================================================
 
-Master channels: 1332
-Channels with guide data: 1019
+Master channels: 1337
+Channels with guide data: 1024
 Channels without guide data: 313
 Channels using fallback-provider guide identity: 0
 Guide window: 3 hours past through 36 hours future
 
-Samsung: 551/551 IDs matched; 4680 programmes
-Pluto: 418/418 IDs matched; 7077 programmes
-Roku: 225/225 IDs matched; 10780 programmes
-Tubi: 168/168 IDs matched; 7780 programmes
+Samsung: 551/551 IDs matched; 4699 programmes
+Pluto: 418/418 IDs matched; 8658 programmes
+Roku: 223/223 IDs matched; 10566 programmes
+Tubi: 174/174 IDs matched; 7701 programmes
 Plex: 0/667 IDs matched; 0 programmes
 
 Sample channels without guide data:
