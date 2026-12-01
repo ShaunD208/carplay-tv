@@ -14,26 +14,26 @@ Alternate feeds retained: 0
 
 Pluto TV
 --------
-Raw channels: 459
+Raw channels: 457
 Non-English filtered: 41
-English candidates: 418
-New unique channels added: 277
+English candidates: 416
+New unique channels added: 275
 Alternate feeds retained: 141
 
 Roku
 ----
 Raw channels: 254
-Non-English filtered: 16
-English candidates: 238
-New unique channels added: 156
+Non-English filtered: 15
+English candidates: 239
+New unique channels added: 157
 Alternate feeds retained: 82
 
 Tubi
 ----
-Raw channels: 182
+Raw channels: 181
 Non-English filtered: 3
-English candidates: 179
-New unique channels added: 57
+English candidates: 178
+New unique channels added: 56
 Alternate feeds retained: 122
 
 Plex
@@ -41,14 +41,14 @@ Plex
 Raw channels: 702
 Non-English filtered: 18
 English candidates: 684
-New unique channels added: 323
-Alternate feeds retained: 361
+New unique channels added: 324
+Alternate feeds retained: 360
 
 ================================================================
 LANGUAGE FILTER SUMMARY
 ================================================================
 
-Total non-English entries filtered: 120
+Total non-English entries filtered: 119
 
 Samsung: 42
   FILTERED: 40 y 20 [Latino] because category 'Latino'
@@ -94,8 +94,8 @@ Pluto: 41
   FILTERED: Crimen [En Español] because category 'En Español'
   FILTERED: Crímenes imperfectos [En Español] because category 'En Español'
 
-Roku: 16
-  FILTERED: Iron Chef en Español [Cooking] because name 'Iron Chef en Español'
+Roku: 15
+  FILTERED: Iron Chef en español [Cooking] because name 'Iron Chef en español'
   FILTERED: COPS en Español [Crime] because name 'COPS en Español'
   FILTERED: Azteca Noticias [News] because name 'Azteca Noticias'
   FILTERED: Euronews Español [News] because name 'Euronews Español'
@@ -104,9 +104,8 @@ Roku: 16
   FILTERED: ViX Novelas de romance [Romance] because name 'ViX Novelas de romance'
   FILTERED: QVC en Español [Shopping] because name 'QVC en Español'
   FILTERED: 123GO! Español [TV & Entertainment] because name '123GO! Español'
-  FILTERED: Cheaters en Español [TV & Entertainment] because name 'Cheaters en Español'
+  FILTERED: Cheaters en español [TV & Entertainment] because name 'Cheaters en español'
   FILTERED: Cine en Español [TV & Entertainment] because name 'Cine en Español'
-  FILTERED: Real America's Voice en Español [TV & Entertainment] because name 'Real America's Voice en Español'
   FILTERED: Runtime Español [TV & Entertainment] because name 'Runtime Español'
   FILTERED: Todo Novelas Más Pasiones [TV & Entertainment] because name 'Todo Novelas Más Pasiones'
   FILTERED: ViX Novelas de oro [TV & Entertainment] because name 'ViX Novelas de oro'
@@ -141,28 +140,28 @@ Plex: 18
 MASTER PLAYLIST SUMMARY
 ================================================================
 
-Total upstream entries: 2191
-Non-English entries filtered: 120
-Final unique English-focused channels: 1364
-Alternate feeds retained: 706
-Channels with fallback feeds: 465
+Total upstream entries: 2188
+Non-English entries filtered: 119
+Final unique English-focused channels: 1363
+Alternate feeds retained: 705
+Channels with fallback feeds: 464
 Known-dead primaries promoted: 0
 Known-dead channels removed: 1
 
 Primary channels by source:
   Samsung: 552
-  Pluto: 277
-  Roku: 155
-  Tubi: 57
-  Plex: 323
+  Pluto: 275
+  Roku: 156
+  Tubi: 56
+  Plex: 324
 
 Top categories:
-  United States: 323
+  United States: 324
   Comedy: 62
   Kids: 58
-  Fast Tubi: 57
   TV & Entertainment: 56
-  Movies: 55
+  Fast Tubi: 56
+  Movies: 54
   Music: 54
   Sports & Outdoors: 53
   Crime: 45
@@ -185,8 +184,8 @@ Top categories:
   Local News: 15
   Anime & Gaming: 14
   Motor Sports: 14
-  Daytime + Game Shows: 14
   News: 14
+  Daytime + Game Shows: 13
   Game Shows: 11
   History + Science: 10
   True Crime: 10
@@ -207,9 +206,9 @@ Server validation is health checking only.
 Chrome/hls.js failure does NOT automatically exclude a channel.
 
 Samples tested: 60
-Server pass: 60
+Server pass: 59
 Server warning: 0
-Server fail: 0
+Server fail: 1
 
 [server-pass] Samsung - 21 Jump Street
   Manifest reachable and appears to be HLS
@@ -243,9 +242,9 @@ Server fail: 0
   Manifest reachable and appears to be HLS
 [server-pass] Pluto - Crackling Fireplace
   Manifest reachable and appears to be HLS
-[server-pass] Pluto - Ghosts
+[server-pass] Pluto - Go Go Gadget!
   Manifest reachable and appears to be HLS
-[server-pass] Pluto - Little Stars Universe
+[server-pass] Pluto - Living With Evil
   Manifest reachable and appears to be HLS
 [server-pass] Pluto - Nikita
   Manifest reachable and appears to be HLS
@@ -267,9 +266,9 @@ Server fail: 0
   Manifest reachable and appears to be HLS
 [server-pass] Roku - This Old House Classic
   Manifest reachable and appears to be HLS
-[server-pass] Roku - ABC7 Sarasota
+[server-pass] Roku - LaMúsica TV
   Manifest reachable and appears to be HLS
-[server-pass] Roku - Like Nastya
+[server-pass] Roku - WSMV 4 News
   Manifest reachable and appears to be HLS
 [server-pass] Roku - FreeTV Clásico
   Manifest reachable and appears to be HLS
@@ -285,27 +284,27 @@ Server fail: 0
   Manifest reachable and appears to be HLS
 [server-pass] Tubi - ACCDN
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - Classic Cinema
+[server-pass] Tubi - Cine EstrellaTV
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - Def Jam
+[server-pass] Tubi - Deal or No Deal USA
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - FilmRise Black TV
+[server-pass] Tubi - Fear Factor USA
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - FOX LOCAL Washington DC
+[server-pass] Tubi - FOX Sports on Tubi
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - Gordon Ramsay
+[server-pass] Tubi - HBO Boxing
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - KGTV San Diego ABC10
+[server-pass] Tubi - Love & Marriage
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - KPNX Phoenix 12 News
+[server-pass] Tubi - Paternity Court by MGM
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - NHL
+[server-pass] Tubi - The Biggest Loser
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - Sweet Escapes
+[server-pass] Tubi - Travel + Adventure
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - theGrio
+[server-pass] Tubi - WBAL Very Baltimore 11
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - Welcome Home
+[server-pass] Tubi - WUSA DC/MD/VA 9
   Manifest reachable and appears to be HLS
 [server-pass] Plex - 123GO!
   Manifest reachable and appears to be HLS
@@ -319,7 +318,7 @@ Server fail: 0
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Jade Fever
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Mi Casa
+[server-pass] Plex - MGM Presents: Westerns
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Perform by Lifetime
   Manifest reachable and appears to be HLS
@@ -329,22 +328,22 @@ Server fail: 0
   Manifest reachable and appears to be HLS
 [server-pass] Plex - True History
   Manifest reachable and appears to be HLS
-[server-pass] Plex - ÚN TV
-  Manifest reachable and appears to be HLS
+[server-fail] Plex - ÚN TV
+  HTTP 504
 
 ================================================================
 V4 NORMALIZED CATEGORY SUMMARY
 ================================================================
 
 Display taxonomy: 21 CarPlay categories
-Channels categorized: 1364
+Channels categorized: 1363
 Generic categories recovered from fallback metadata: 0
 United States display category: 0
 
-  News: 57
-  Local News: 25
+  News: 55
+  Local News: 23
   Sports: 138
-  Movies: 78
+  Movies: 77
   TV: 154
   Comedy: 66
   Crime: 71
@@ -359,22 +358,24 @@ United States display category: 0
   History & Science: 56
   Documentary: 7
   Anime: 22
-  Game Shows: 30
+  Game Shows: 29
   Westerns: 12
-  Other: 135
+  Other: 140
 
 ================================================================
 V4 OTHER CHANNEL AUDIT
 ================================================================
 
-Unresolved Other channels: 135
+Unresolved Other channels: 140
 Remaining entries are intentionally left unresolved rather than forcing a low-confidence category.
 
   Crackling Fireplace | source=Pluto | original=Season's Greetings | useful=Season's Greetings
   Festive Fireplace | source=Pluto | original=Season's Greetings | useful=Season's Greetings
   Places & Spaces | source=Pluto | original=Season's Greetings | useful=Season's Greetings
   Pluto TV Mistletoe | source=Pluto | original=Season's Greetings | useful=Season's Greetings
+  Lionsgate Holiday Collection | source=Roku | original=Holiday | useful=Holiday
   ACCDN | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  CBS 6 Richmond WTVR | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Chasing Criminals | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Cheddar | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Cine EstrellaTV | source=Tubi | original=Fast Tubi | useful=Fast Tubi
@@ -385,9 +386,6 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   In the Garage | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Jesser | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Jubilee | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KGTV San Diego ABC10 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KING Seattle 5 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KNXV Arizona ABC15 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Love & Marriage | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Lucha Plus | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   MADtv | source=Tubi | original=Fast Tubi | useful=Fast Tubi
@@ -399,6 +397,11 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   The Johnny Carson Show | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   theGrio | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   UEFA.tv | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WBAL Very Baltimore 11 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WGAL Very Lancaster 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WMAR 2 Baltimore | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WMUR Very New Hampshire 9 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WUSA DC/MD/VA 9 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   365BLK [FAST] | source=Plex | original=United States | useful=United States
   A Touch of Frost | source=Plex | original=United States | useful=United States
   AddictaTV | source=Plex | original=United States | useful=United States
@@ -435,6 +438,7 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   Gata Salvaje | source=Plex | original=United States | useful=United States
   GET | source=Plex | original=United States | useful=United States
   Glewed TV | source=Plex | original=United States | useful=United States
+  GrowthDay Network | source=Plex | original=United States | useful=United States
   Hi-YAH! | source=Plex | original=United States | useful=United States
   Historias de Corazón | source=Plex | original=United States | useful=United States
   Hit List | source=Plex | original=United States | useful=United States
@@ -510,9 +514,9 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
 FINAL ENGLISH-ONLY CLEANUP
 ================================================================
 
-Channels before final cleanup: 1364
+Channels before final cleanup: 1363
 Clearly non-English channels removed: 28
-Final English-focused channels: 1336
+Final English-focused channels: 1335
 
 Removed by primary source:
   Plex: 11
@@ -562,16 +566,16 @@ Custom channels added: 1
 EPG / NOW PLAYING SUMMARY
 ================================================================
 
-Master channels: 1337
-Channels with guide data: 1024
-Channels without guide data: 313
+Master channels: 1336
+Channels with guide data: 1022
+Channels without guide data: 314
 Channels using fallback-provider guide identity: 0
 Guide window: 3 hours past through 36 hours future
 
-Samsung: 551/551 IDs matched; 4699 programmes
-Pluto: 418/418 IDs matched; 8658 programmes
-Roku: 223/223 IDs matched; 10566 programmes
-Tubi: 174/174 IDs matched; 7701 programmes
+Samsung: 551/551 IDs matched; 4639 programmes
+Pluto: 416/416 IDs matched; 8628 programmes
+Roku: 224/224 IDs matched; 10915 programmes
+Tubi: 173/173 IDs matched; 6034 programmes
 Plex: 0/667 IDs matched; 0 programmes
 
 Sample channels without guide data:
