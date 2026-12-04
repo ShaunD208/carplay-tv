@@ -14,27 +14,27 @@ Alternate feeds retained: 0
 
 Pluto TV
 --------
-Raw channels: 457
+Raw channels: 458
 Non-English filtered: 41
-English candidates: 416
-New unique channels added: 275
+English candidates: 417
+New unique channels added: 276
 Alternate feeds retained: 141
 
 Roku
 ----
-Raw channels: 253
-Non-English filtered: 15
+Raw channels: 254
+Non-English filtered: 16
 English candidates: 238
-New unique channels added: 156
-Alternate feeds retained: 82
+New unique channels added: 155
+Alternate feeds retained: 83
 
 Tubi
 ----
-Raw channels: 177
+Raw channels: 277
 Non-English filtered: 3
-English candidates: 174
-New unique channels added: 51
-Alternate feeds retained: 123
+English candidates: 274
+New unique channels added: 150
+Alternate feeds retained: 124
 
 Plex
 ----
@@ -48,7 +48,7 @@ Alternate feeds retained: 357
 LANGUAGE FILTER SUMMARY
 ================================================================
 
-Total non-English entries filtered: 119
+Total non-English entries filtered: 120
 
 Samsung: 42
   FILTERED: 40 y 20 [Latino] because category 'Latino'
@@ -94,7 +94,7 @@ Pluto: 41
   FILTERED: Crimen [En Español] because category 'En Español'
   FILTERED: Crímenes imperfectos [En Español] because category 'En Español'
 
-Roku: 15
+Roku: 16
   FILTERED: Iron Chef en español [Cooking] because name 'Iron Chef en español'
   FILTERED: COPS en Español [Crime] because name 'COPS en Español'
   FILTERED: Azteca Noticias [News] because name 'Azteca Noticias'
@@ -104,6 +104,7 @@ Roku: 15
   FILTERED: ViX Novelas de romance [Romance] because name 'ViX Novelas de romance'
   FILTERED: QVC en Español [Shopping] because name 'QVC en Español'
   FILTERED: 123GO! Español [TV & Entertainment] because name '123GO! Español'
+  FILTERED: Cheaters en español [TV & Entertainment] because name 'Cheaters en español'
   FILTERED: Cine en Español [TV & Entertainment] because name 'Cine en Español'
   FILTERED: Real America's Voice en Español [TV & Entertainment] because name 'Real America's Voice en Español'
   FILTERED: Runtime Español [TV & Entertainment] because name 'Runtime Español'
@@ -140,30 +141,30 @@ Plex: 18
 MASTER PLAYLIST SUMMARY
 ================================================================
 
-Total upstream entries: 2175
-Non-English entries filtered: 119
-Final unique English-focused channels: 1352
-Alternate feeds retained: 703
-Channels with fallback feeds: 463
+Total upstream entries: 2277
+Non-English entries filtered: 120
+Final unique English-focused channels: 1451
+Alternate feeds retained: 705
+Channels with fallback feeds: 464
 Known-dead primaries promoted: 0
 Known-dead channels removed: 1
 
 Primary channels by source:
   Samsung: 551
-  Pluto: 275
-  Roku: 155
-  Tubi: 51
+  Pluto: 276
+  Roku: 154
+  Tubi: 150
   Plex: 320
 
 Top categories:
   United States: 320
+  Fast Tubi: 150
   Comedy: 63
   Kids: 58
-  TV & Entertainment: 56
+  TV & Entertainment: 55
   Movies: 54
   Music: 54
   Sports & Outdoors: 52
-  Fast Tubi: 51
   Crime: 44
   Action & Drama: 43
   Home & Food: 40
@@ -179,8 +180,8 @@ Top categories:
   Drama: 20
   Ambiance: 18
   Home + Food: 17
+  Sci-Fi: 16
   Western & Classic TV: 15
-  Sci-Fi: 15
   Local News: 15
   Anime & Gaming: 14
   Motor Sports: 14
@@ -206,9 +207,9 @@ Server validation is health checking only.
 Chrome/hls.js failure does NOT automatically exclude a channel.
 
 Samples tested: 60
-Server pass: 60
+Server pass: 59
 Server warning: 0
-Server fail: 0
+Server fail: 1
 
 [server-pass] Samsung - 21 Jump Street
   Manifest reachable and appears to be HLS
@@ -246,13 +247,13 @@ Server fail: 0
   Manifest reachable and appears to be HLS
 [server-pass] Pluto - Living With Evil
   Manifest reachable and appears to be HLS
-[server-pass] Pluto - Nikita
+[server-pass] Pluto - Nip/Tuck
   Manifest reachable and appears to be HLS
-[server-pass] Pluto - Pluto TV Crime Drama
+[server-pass] Pluto - Pluto TV Crime Movies
   Manifest reachable and appears to be HLS
-[server-pass] Pluto - Pluto TV Staff Picks
+[server-pass] Pluto - Pluto TV Terror
   Manifest reachable and appears to be HLS
-[server-pass] Pluto - Star Trek: The Next Generation
+[server-pass] Pluto - Star Trek: Voyager
   Manifest reachable and appears to be HLS
 [server-pass] Pluto - Third Watch
   Manifest reachable and appears to be HLS
@@ -270,41 +271,41 @@ Server fail: 0
   Manifest reachable and appears to be HLS
 [server-pass] Roku - Like Nastya
   Manifest reachable and appears to be HLS
-[server-pass] Roku - FreeTV Clásico
+[server-pass] Roku - FreeTV Asia
   Manifest reachable and appears to be HLS
-[server-pass] Roku - AYM Sports 3 USA
+[server-pass] Roku - Xena
   Manifest reachable and appears to be HLS
-[server-pass] Roku - FilmRise Classic TV
+[server-pass] Roku - FilmRise British TV
   Manifest reachable and appears to be HLS
-[server-pass] Roku - Life with Derek
+[server-pass] Roku - Latinus
   Manifest reachable and appears to be HLS
-[server-pass] Roku - The Ed Sullivan Show
+[server-pass] Roku - The Dick Van Dyke Show
   Manifest reachable and appears to be HLS
 [server-pass] Roku - Weathernation
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - ACCDN
+[server-pass] Tubi - 25 News KXXV / KRHD
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - Classic Cinema
+[server-pass] Tubi - Def Jam
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - Deal or No Deal USA
+[server-fail] Tubi - FOX LOCAL Houston
+  HTTP 403
+[server-pass] Tubi - Garden with Monty Don
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - Fear Factor USA
+[server-pass] Tubi - KERO 23 Bakersfield
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - FOX LOCAL Washington DC
+[server-pass] Tubi - KOAA News 5 Colorado
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - Gordon Ramsay
+[server-pass] Tubi - KUSA 9NEWS
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - Jesser
+[server-pass] Tubi - Sweet Escapes
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - NASCAR
+[server-pass] Tubi - WAPT Very Jackson 16
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - Real Madrid
+[server-pass] Tubi - WJCL Very Savannah 22
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - The FBI Files
+[server-pass] Tubi - WPXI Pittsburgh
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - True Crime Now
-  Manifest reachable and appears to be HLS
-[server-pass] Tubi - WXII Very Carolina 12
+[server-pass] Tubi - WYFF Very S. Carolina 4
   Manifest reachable and appears to be HLS
 [server-pass] Plex - 123GO!
   Manifest reachable and appears to be HLS
@@ -336,20 +337,20 @@ V4 NORMALIZED CATEGORY SUMMARY
 ================================================================
 
 Display taxonomy: 21 CarPlay categories
-Channels categorized: 1352
+Channels categorized: 1451
 Generic categories recovered from fallback metadata: 0
 United States display category: 0
 
-  News: 55
-  Local News: 23
+  News: 73
+  Local News: 44
   Sports: 134
   Movies: 77
-  TV: 154
+  TV: 153
   Comedy: 67
   Crime: 70
   Reality: 104
   Classics: 44
-  Sci-Fi & Horror: 56
+  Sci-Fi & Horror: 57
   Kids: 73
   Music: 86
   Food & Home: 75
@@ -360,13 +361,13 @@ United States display category: 0
   Anime: 22
   Game Shows: 29
   Westerns: 12
-  Other: 132
+  Other: 192
 
 ================================================================
 V4 OTHER CHANNEL AUDIT
 ================================================================
 
-Unresolved Other channels: 132
+Unresolved Other channels: 192
 Remaining entries are intentionally left unresolved rather than forcing a low-confidence category.
 
   Crackling Fireplace | source=Pluto | original=Season's Greetings | useful=Season's Greetings
@@ -375,28 +376,88 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   Pluto TV Mistletoe | source=Pluto | original=Season's Greetings | useful=Season's Greetings
   Lionsgate Holiday Collection | source=Roku | original=Holiday | useful=Holiday
   ACCDN | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  CBS 6 Richmond WTVR | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Chasing Criminals | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Cheddar | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Cine EstrellaTV | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Def Jam | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Family Unscripted | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  FOX 13 Salt Lake | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  FOX 2 Detroit | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  FOX 5 Atlanta | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  FOX13 Memphis | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  FOX23 Tulsa | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Ghosts are Real | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Hersphere | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   In the Garage | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Jesser | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Jubilee | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KARE Minneapolis 11 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KCCI Very Iowa Des Moines 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KCRA Very Sacramento 3 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KERO 23 Bakersfield | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KGTV San Diego ABC10 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KGW Portland 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KHBS Very Arkansas 40 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KHOU Houston 11 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KING Seattle 5 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KMBC Very Kansas City 9 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KNXV Arizona ABC15 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KOCO Very Oklahoma 5 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KPAX Missoula | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KRIS6 Corpus Christi | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KRTV Great Falls | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KSBW Very Monterey 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KSDK St. Louis 5 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KSHB Kansas City 41 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KUSA 9NEWS | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KXTV Sacramento ABC10 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Love & Marriage | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Lucha Plus | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   MADtv | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   NASCAR | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  NBC 26 WGBA Green Bay | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Real Madrid | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Sweet Escapes | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  Tampa Bay 28 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   The Breakfast Club on iHeartRadio | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   The FBI Files | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   The Johnny Carson Show | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   theGrio | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   UEFA.tv | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WAPT Very Jackson 16 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WBAL Very Baltimore 11 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WBNS Columbus 10 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WCPO 9 Cincinnati | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WDSU Very New Orleans 6 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WESH Very Orlando 2 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WFAA Dallas–Fort Worth 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   WFMY Greensboro 2 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WFTV Orlando | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WGAL Very Lancaster 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WHIO Dayton | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WJCL Very Savannah 22 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WKYC Cleveland 3 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WLKY Very Louisville 32 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WLWT Very Cincinnati 5 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WMAR 2 Baltimore | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WMOR Very Tampa Bay 32 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WMTW Very Maine 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WMUR Very New Hampshire 9 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WPBF Very South Florida 25 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WPTV West Palm Beach 5 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WPTZ Very Champlain 5 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WPXI Pittsburgh | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WSB Atlanta | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WTAE Very Pittsburgh 4 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WTHR Indianapolis 13 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WTIC Hartford FOX61 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WTVF Nashville 5 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WTXL Tallahassee | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WUSA DC/MD/VA 9 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WVTM Very Alabama 13 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WXIA 11Alive | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WXMI FOX 17 West Michigan | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   365BLK [FAST] | source=Plex | original=United States | useful=United States
   A Touch of Frost | source=Plex | original=United States | useful=United States
   AddictaTV | source=Plex | original=United States | useful=United States
@@ -506,9 +567,9 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
 FINAL ENGLISH-ONLY CLEANUP
 ================================================================
 
-Channels before final cleanup: 1352
+Channels before final cleanup: 1451
 Clearly non-English channels removed: 28
-Final English-focused channels: 1324
+Final English-focused channels: 1423
 
 Removed by primary source:
   Plex: 11
@@ -558,22 +619,23 @@ Custom channels added: 1
 EPG / NOW PLAYING SUMMARY
 ================================================================
 
-Master channels: 1325
-Channels with guide data: 1297
-Channels without guide data: 28
+Master channels: 1424
+Channels with guide data: 1397
+Channels without guide data: 27
 Channels using fallback-provider guide identity: 0
 Guide window: 3 hours past through 36 hours future
 
-Samsung: 550/550 IDs matched; 4700 programmes
-Pluto: 416/416 IDs matched; 8695 programmes
-Roku: 223/223 IDs matched; 10653 programmes
-Tubi: 169/169 IDs matched; 8396 programmes
-Plex: 626/660 IDs matched; 15180 programmes
+Samsung: 550/550 IDs matched; 4637 programmes
+Pluto: 417/417 IDs matched; 8569 programmes
+Roku: 223/223 IDs matched; 11326 programmes
+Tubi: 269/269 IDs matched; 12256 programmes
+Plex: 626/660 IDs matched; 14293 programmes
 
 Sample channels without guide data:
   Alternative
   Classic Rock
   Easy Listening
+  Eddie's Wonderland
   Euro Hits
   Flashback 70s
   FrightFlix
@@ -591,8 +653,6 @@ Sample channels without guide data:
   The Reuters 60
   The Spa
   Today's K-Pop
-  TRACE Brazuca
-  TRACE Latina
   Tribunal Justice
   VR+
   Watch it SCREAM
