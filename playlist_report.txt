@@ -22,11 +22,11 @@ Alternate feeds retained: 141
 
 Roku
 ----
-Raw channels: 254
-Non-English filtered: 16
-English candidates: 238
-New unique channels added: 155
-Alternate feeds retained: 83
+Raw channels: 251
+Non-English filtered: 15
+English candidates: 236
+New unique channels added: 154
+Alternate feeds retained: 82
 
 Tubi
 ----
@@ -38,10 +38,10 @@ Alternate feeds retained: 124
 
 Plex
 ----
-Raw channels: 695
-Non-English filtered: 18
-English candidates: 677
-New unique channels added: 320
+Raw channels: 699
+Non-English filtered: 19
+English candidates: 680
+New unique channels added: 323
 Alternate feeds retained: 357
 
 ================================================================
@@ -94,11 +94,10 @@ Pluto: 41
   FILTERED: Crimen [En Español] because category 'En Español'
   FILTERED: Crímenes imperfectos [En Español] because category 'En Español'
 
-Roku: 16
+Roku: 15
   FILTERED: Iron Chef en español [Cooking] because name 'Iron Chef en español'
   FILTERED: COPS en Español [Crime] because name 'COPS en Español'
   FILTERED: Azteca Noticias [News] because name 'Azteca Noticias'
-  FILTERED: Euronews Español [News] because name 'Euronews Español'
   FILTERED: Noticias Telemundo AHORA [News] because name 'Noticias Telemundo AHORA'
   FILTERED: RCN Noticias [News] because name 'RCN Noticias'
   FILTERED: ViX Novelas de romance [Romance] because name 'ViX Novelas de romance'
@@ -117,7 +116,7 @@ Tubi: 3
   FILTERED: Fox Sports En Español [Fast Tubi] because name 'Fox Sports En Español'
   FILTERED: Todo Novelas más Pasiones [Fast Tubi] because name 'Todo Novelas más Pasiones'
 
-Plex: 18
+Plex: 19
   FILTERED: ADN NOTICIAS [United States] because name 'ADN NOTICIAS'
   FILTERED: AMC en Español [United States] because name 'AMC en Español'
   FILTERED: beIN Sports Xtra en Español [United States] because name 'beIN Sports Xtra en Español'
@@ -125,6 +124,7 @@ Plex: 18
   FILTERED: Canela.TV Novelas y Dramas [United States] because name 'Canela.TV Novelas y Dramas'
   FILTERED: Cheaters en Español [United States] because name 'Cheaters en Español'
   FILTERED: Cine en Español [United States] because name 'Cine en Español'
+  FILTERED: Daystar Español [United States] because name 'Daystar Español'
   FILTERED: ElectricNOW en Español [United States] because name 'ElectricNOW en Español'
   FILTERED: Ice Pilots NWT (en español) [United States] because name 'Ice Pilots NWT (en español)'
   FILTERED: Iron Chef en español [United States] because name 'Iron Chef en español'
@@ -141,23 +141,23 @@ Plex: 18
 MASTER PLAYLIST SUMMARY
 ================================================================
 
-Total upstream entries: 2277
+Total upstream entries: 2278
 Non-English entries filtered: 120
-Final unique English-focused channels: 1451
-Alternate feeds retained: 705
-Channels with fallback feeds: 464
+Final unique English-focused channels: 1453
+Alternate feeds retained: 704
+Channels with fallback feeds: 463
 Known-dead primaries promoted: 0
 Known-dead channels removed: 1
 
 Primary channels by source:
   Samsung: 551
   Pluto: 276
-  Roku: 154
+  Roku: 153
   Tubi: 150
-  Plex: 320
+  Plex: 323
 
 Top categories:
-  United States: 320
+  United States: 323
   Fast Tubi: 150
   Comedy: 63
   Kids: 58
@@ -169,7 +169,7 @@ Top categories:
   Action & Drama: 43
   Home & Food: 40
   Reality TV: 38
-  Sports: 35
+  Sports: 34
   Lifestyle & Pop Culture: 28
   Nature, History & Science: 28
   News & Opinion: 26
@@ -207,9 +207,9 @@ Server validation is health checking only.
 Chrome/hls.js failure does NOT automatically exclude a channel.
 
 Samples tested: 60
-Server pass: 59
+Server pass: 57
 Server warning: 0
-Server fail: 1
+Server fail: 3
 
 [server-pass] Samsung - 21 Jump Street
   Manifest reachable and appears to be HLS
@@ -265,21 +265,21 @@ Server fail: 1
   Manifest reachable and appears to be HLS
 [server-pass] Roku - First 48
   Manifest reachable and appears to be HLS
-[server-pass] Roku - This Old House Shorts
+[server-pass] Roku - This Old House Classic
   Manifest reachable and appears to be HLS
-[server-pass] Roku - ABC7 Sarasota
+[server-pass] Roku - LaMúsica TV
   Manifest reachable and appears to be HLS
-[server-pass] Roku - Like Nastya
+[server-pass] Roku - WSMV 4 News
   Manifest reachable and appears to be HLS
 [server-pass] Roku - FreeTV Asia
   Manifest reachable and appears to be HLS
-[server-pass] Roku - Xena
+[server-pass] Roku - AYM Sports 3 USA
   Manifest reachable and appears to be HLS
-[server-pass] Roku - FilmRise British TV
+[server-pass] Roku - FilmRise Creators
   Manifest reachable and appears to be HLS
-[server-pass] Roku - Latinus
+[server-pass] Roku - Life with Derek
   Manifest reachable and appears to be HLS
-[server-pass] Roku - The Dick Van Dyke Show
+[server-pass] Roku - The Ed Sullivan Show
   Manifest reachable and appears to be HLS
 [server-pass] Roku - Weathernation
   Manifest reachable and appears to be HLS
@@ -311,7 +311,7 @@ Server fail: 1
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Beyond Paranormal
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Corner Gas
+[server-pass] Plex - Cosmic Frontiers
   Manifest reachable and appears to be HLS
 [server-pass] Plex - FEVA TV
   Manifest reachable and appears to be HLS
@@ -319,31 +319,31 @@ Server fail: 1
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Jade Fever
   Manifest reachable and appears to be HLS
-[server-pass] Plex - MGM Presents: Westerns
+[server-pass] Plex - Mi Casa
   Manifest reachable and appears to be HLS
-[server-pass] Plex - People are Awesome
+[server-pass] Plex - Perform by Lifetime
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Shout! Movies
+[server-pass] Plex - Silent Witness|New Tricks
   Manifest reachable and appears to be HLS
 [server-pass] Plex - That Girl
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Tribunal Justice
-  Manifest reachable and appears to be HLS
-[server-pass] Plex - Éxitos del Momento
-  Manifest reachable and appears to be HLS
+[server-fail] Plex - True History
+  HTTP 429
+[server-fail] Plex - Éxitos del Momento
+  HTTP 429
 
 ================================================================
 V4 NORMALIZED CATEGORY SUMMARY
 ================================================================
 
 Display taxonomy: 21 CarPlay categories
-Channels categorized: 1451
+Channels categorized: 1453
 Generic categories recovered from fallback metadata: 0
 United States display category: 0
 
   News: 73
   Local News: 44
-  Sports: 134
+  Sports: 133
   Movies: 77
   TV: 153
   Comedy: 67
@@ -361,13 +361,13 @@ United States display category: 0
   Anime: 22
   Game Shows: 29
   Westerns: 12
-  Other: 192
+  Other: 195
 
 ================================================================
 V4 OTHER CHANNEL AUDIT
 ================================================================
 
-Unresolved Other channels: 192
+Unresolved Other channels: 195
 Remaining entries are intentionally left unresolved rather than forcing a low-confidence category.
 
   Crackling Fireplace | source=Pluto | original=Season's Greetings | useful=Season's Greetings
@@ -483,6 +483,7 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   CombaTV | source=Plex | original=United States | useful=United States
   Comercio TV | source=Plex | original=United States | useful=United States
   Corazón | source=Plex | original=United States | useful=United States
+  Daystar Television Network | source=Plex | original=United States | useful=United States
   Eastenders | source=Plex | original=United States | useful=United States
   Emoción Atres | source=Plex | original=United States | useful=United States
   Entertains | source=Plex | original=United States | useful=United States
@@ -540,6 +541,7 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   Robot Wars by Mech+ | source=Plex | original=United States | useful=United States
   Screambox TV | source=Plex | original=United States | useful=United States
   Shemaroo Bollywood | source=Plex | original=United States | useful=United States
+  Ski & Snowboard World Cup | source=Plex | original=United States | useful=United States
   SKWAD | source=Plex | original=United States | useful=United States
   Slightly Off IFC | source=Plex | original=United States | useful=United States
   SLOPES | source=Plex | original=United States | useful=United States
@@ -560,6 +562,7 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   WAPA+ | source=Plex | original=United States | useful=United States
   Wedotv Amor Piel Salvaje | source=Plex | original=United States | useful=United States
   Wonder | source=Plex | original=United States | useful=United States
+  World Rally Championship | source=Plex | original=United States | useful=United States
   Wu Tang Collection | source=Plex | original=United States | useful=United States
   Éxitos del Momento | source=Plex | original=United States | useful=United States
 
@@ -567,13 +570,13 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
 FINAL ENGLISH-ONLY CLEANUP
 ================================================================
 
-Channels before final cleanup: 1451
-Clearly non-English channels removed: 28
-Final English-focused channels: 1423
+Channels before final cleanup: 1453
+Clearly non-English channels removed: 27
+Final English-focused channels: 1426
 
 Removed by primary source:
   Plex: 11
-  Roku: 13
+  Roku: 12
   Samsung: 1
   Tubi: 3
 
@@ -585,7 +588,6 @@ Removed channels:
   Estrella TV | source=Roku | original=News
   Cine Romantico | source=Roku | original=Romance
   DEPORTES ESTRELLATV | source=Roku | original=Sports
-  ViX Lo Mejor de Liga MX | source=Roku | original=Sports
   Azteca Internacional | source=Roku | original=TV & Entertainment
   Canal ViX | source=Roku | original=TV & Entertainment
   Novelísima | source=Roku | original=TV & Entertainment
@@ -619,31 +621,39 @@ Custom channels added: 1
 EPG / NOW PLAYING SUMMARY
 ================================================================
 
-Master channels: 1424
-Channels with guide data: 1397
-Channels without guide data: 27
+Master channels: 1427
+Channels with guide data: 1391
+Channels without guide data: 36
 Channels using fallback-provider guide identity: 0
 Guide window: 3 hours past through 36 hours future
 
-Samsung: 550/550 IDs matched; 4637 programmes
-Pluto: 417/417 IDs matched; 8569 programmes
-Roku: 223/223 IDs matched; 11326 programmes
-Tubi: 269/269 IDs matched; 12256 programmes
-Plex: 626/660 IDs matched; 14293 programmes
+Samsung: 550/550 IDs matched; 4694 programmes
+Pluto: 417/417 IDs matched; 7378 programmes
+Roku: 222/222 IDs matched; 11054 programmes
+Tubi: 269/269 IDs matched; 11854 programmes
+Plex: 615/663 IDs matched; 8675 programmes
 
 Sample channels without guide data:
+  24 Hour Free Movies
   Alternative
+  Cesar's Pack Leader TV
   Classic Rock
+  Comercio TV
+  Cricket Gold
   Easy Listening
   Eddie's Wonderland
   Euro Hits
   Flashback 70s
   FrightFlix
+  Hard Knocks
   Hip-Hop/R&B
   Hit List
   Movie Music by Stingray
+  Mr. Bean
+  Mr. Bean Live Action
   Nothin' But 90s
   Pop Adult
+  RCM
   Remember the ‘80s
   SLOPES
   Smooth Jazz
@@ -654,6 +664,7 @@ Sample channels without guide data:
   The Spa
   Today's K-Pop
   Tribunal Justice
+  Vikings
   VR+
   Watch it SCREAM
   Y2K
