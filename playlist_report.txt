@@ -22,18 +22,18 @@ Alternate feeds retained: 141
 
 Roku
 ----
-Raw channels: 254
+Raw channels: 255
 Non-English filtered: 16
-English candidates: 238
-New unique channels added: 155
+English candidates: 239
+New unique channels added: 156
 Alternate feeds retained: 83
 
 Tubi
 ----
-Raw channels: 177
+Raw channels: 179
 Non-English filtered: 3
-English candidates: 174
-New unique channels added: 52
+English candidates: 176
+New unique channels added: 54
 Alternate feeds retained: 122
 
 Plex
@@ -41,8 +41,8 @@ Plex
 Raw channels: 699
 Non-English filtered: 19
 English candidates: 680
-New unique channels added: 324
-Alternate feeds retained: 356
+New unique channels added: 323
+Alternate feeds retained: 357
 
 ================================================================
 LANGUAGE FILTER SUMMARY
@@ -142,30 +142,30 @@ Plex: 19
 MASTER PLAYLIST SUMMARY
 ================================================================
 
-Total upstream entries: 2181
+Total upstream entries: 2184
 Non-English entries filtered: 121
-Final unique English-focused channels: 1357
-Alternate feeds retained: 702
-Channels with fallback feeds: 461
+Final unique English-focused channels: 1359
+Alternate feeds retained: 703
+Channels with fallback feeds: 462
 Known-dead primaries promoted: 0
 Known-dead channels removed: 1
 
 Primary channels by source:
   Samsung: 551
   Pluto: 276
-  Roku: 154
-  Tubi: 52
-  Plex: 324
+  Roku: 155
+  Tubi: 54
+  Plex: 323
 
 Top categories:
-  United States: 324
+  United States: 323
   Comedy: 63
   Kids: 58
-  TV & Entertainment: 55
+  TV & Entertainment: 56
   Movies: 54
   Music: 54
+  Fast Tubi: 54
   Sports & Outdoors: 52
-  Fast Tubi: 52
   Crime: 44
   Action & Drama: 43
   Home & Food: 40
@@ -208,9 +208,9 @@ Server validation is health checking only.
 Chrome/hls.js failure does NOT automatically exclude a channel.
 
 Samples tested: 60
-Server pass: 54
+Server pass: 52
 Server warning: 0
-Server fail: 6
+Server fail: 8
 
 [server-pass] Samsung - 21 Jump Street
   Manifest reachable and appears to be HLS
@@ -272,38 +272,38 @@ Server fail: 6
   Manifest reachable and appears to be HLS
 [server-pass] Roku - Like Nastya
   Manifest reachable and appears to be HLS
-[server-pass] Roku - FreeTV Asia
+[server-pass] Roku - FreeTV Clásico
   Manifest reachable and appears to be HLS
-[server-pass] Roku - Xena
+[server-pass] Roku - AYM Sports 3 USA
   Manifest reachable and appears to be HLS
-[server-pass] Roku - FilmRise British TV
+[server-pass] Roku - FilmRise Classic TV
   Manifest reachable and appears to be HLS
-[server-pass] Roku - Latinus
+[server-pass] Roku - Life with Derek
   Manifest reachable and appears to be HLS
-[server-pass] Roku - The Dick Van Dyke Show
+[server-pass] Roku - The Ed Sullivan Show
   Manifest reachable and appears to be HLS
 [server-pass] Roku - Weathernation
   Manifest reachable and appears to be HLS
-[server-fail] Tubi - 25 News KXXV / KRHD
+[server-fail] Tubi - ACCDN
   HTTP 403
-[server-fail] Tubi - Cine EstrellaTV
+[server-pass] Tubi - Classic Cinema
+  Manifest reachable and appears to be HLS
+[server-fail] Tubi - Def Jam
   HTTP 403
-[server-pass] Tubi - Crime Cults Killers
-  Manifest reachable and appears to be HLS
-[server-pass] Tubi - Family Unscripted
-  Manifest reachable and appears to be HLS
-[server-fail] Tubi - FOX LOCAL New York
+[server-fail] Tubi - Fear Factor USA
   HTTP 403
-[server-pass] Tubi - Generation Drama
-  Manifest reachable and appears to be HLS
-[server-pass] Tubi - In the Garage
-  Manifest reachable and appears to be HLS
+[server-fail] Tubi - FOX LOCAL Washington DC
+  HTTP 403
+[server-fail] Tubi - Gordon Ramsay
+  HTTP 403
+[server-fail] Tubi - Jubilee
+  HTTP 403
 [server-pass] Tubi - Love & Marriage
   Manifest reachable and appears to be HLS
 [server-fail] Tubi - Paternity Court by MGM
   HTTP 403
-[server-fail] Tubi - The Biggest Loser
-  HTTP 403
+[server-pass] Tubi - Sweet Escapes
+  Manifest reachable and appears to be HLS
 [server-fail] Tubi - theGrio
   HTTP 403
 [server-pass] Tubi - Welcome Home
@@ -318,17 +318,17 @@ Server fail: 6
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Great British Menu
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Journy
+[server-pass] Plex - Jade Fever
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Mi Casa
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Pink Panther
+[server-pass] Plex - Perform by Lifetime
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Ski & Snowboard World Cup
+[server-pass] Plex - Silent Witness|New Tricks
   Manifest reachable and appears to be HLS
-[server-pass] Plex - The Bold and the Beautiful
+[server-pass] Plex - That Girl
   Manifest reachable and appears to be HLS
-[server-pass] Plex - TVB Pearl Drama
+[server-pass] Plex - True History
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Éxitos del Momento
   Manifest reachable and appears to be HLS
@@ -338,15 +338,15 @@ V4 NORMALIZED CATEGORY SUMMARY
 ================================================================
 
 Display taxonomy: 21 CarPlay categories
-Channels categorized: 1357
+Channels categorized: 1359
 Generic categories recovered from fallback metadata: 0
 United States display category: 0
 
-  News: 56
-  Local News: 23
+  News: 55
+  Local News: 24
   Sports: 134
   Movies: 77
-  TV: 153
+  TV: 154
   Comedy: 67
   Crime: 70
   Reality: 104
@@ -362,13 +362,13 @@ United States display category: 0
   Anime: 22
   Game Shows: 29
   Westerns: 12
-  Other: 136
+  Other: 137
 
 ================================================================
 V4 OTHER CHANNEL AUDIT
 ================================================================
 
-Unresolved Other channels: 136
+Unresolved Other channels: 137
 Remaining entries are intentionally left unresolved rather than forcing a low-confidence category.
 
   Crackling Fireplace | source=Pluto | original=Season's Greetings | useful=Season's Greetings
@@ -387,7 +387,9 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   In the Garage | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Jesser | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Jubilee | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KRIS6 Corpus Christi | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KCRA Very Sacramento 3 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KSBW Very Monterey 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KXTV Sacramento ABC10 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Love & Marriage | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Lucha Plus | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   MADtv | source=Tubi | original=Fast Tubi | useful=Fast Tubi
@@ -498,7 +500,6 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   Trailers From Hell | source=Plex | original=United States | useful=United States
   Tribunal Justice | source=Plex | original=United States | useful=United States
   TVOne Stars & Stories | source=Plex | original=United States | useful=United States
-  Unspeakable | source=Plex | original=United States | useful=United States
   Vikings | source=Plex | original=United States | useful=United States
   VR+ | source=Plex | original=United States | useful=United States
   WAPA+ | source=Plex | original=United States | useful=United States
@@ -512,9 +513,9 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
 FINAL ENGLISH-ONLY CLEANUP
 ================================================================
 
-Channels before final cleanup: 1357
+Channels before final cleanup: 1359
 Clearly non-English channels removed: 28
-Final English-focused channels: 1329
+Final English-focused channels: 1331
 
 Removed by primary source:
   Plex: 11
@@ -564,25 +565,30 @@ Custom channels added: 1
 EPG / NOW PLAYING SUMMARY
 ================================================================
 
-Master channels: 1330
-Channels with guide data: 1282
-Channels without guide data: 48
+Master channels: 1332
+Channels with guide data: 1277
+Channels without guide data: 55
 Channels using fallback-provider guide identity: 0
 Guide window: 3 hours past through 36 hours future
 
-Samsung: 550/550 IDs matched; 4712 programmes
-Pluto: 417/417 IDs matched; 8646 programmes
-Roku: 223/223 IDs matched; 10595 programmes
-Tubi: 169/169 IDs matched; 6839 programmes
-Plex: 587/663 IDs matched; 5650 programmes
+Samsung: 550/550 IDs matched; 4673 programmes
+Pluto: 417/417 IDs matched; 8611 programmes
+Roku: 224/224 IDs matched; 11245 programmes
+Tubi: 171/171 IDs matched; 6617 programmes
+Plex: 577/663 IDs matched; 4526 programmes
 
 Sample channels without guide data:
+  5-Minute Crafts
+  Action Hollywood Movies
   Alternative
   Cesar's Pack Leader TV
   Classic Rock
+  Comercio TV
   Corner Gas
+  Cosmic Frontiers
   Deal Zone Presented By History
   Delito
+  EarthXtra
   Easy Listening
   Eddie's Wonderland
   Emoción Atres
@@ -595,25 +601,20 @@ Sample channels without guide data:
   History's Mysteries
   Hit List
   Legacy
+  Mera Mera TV
   Movie Music by Stingray
   Mr. Bean
   Mr. Bean Live Action
-  Mysteria
   Nothin' But 90s
   PeliMex
   Perform by Lifetime
+  Plex24
   Pop Adult
   RCM
   Remember the ‘80s
-  SKWAD
   SLOPES
+  SLVR Sports and Entertainment (SLVR)
   Smooth Jazz
   Sonic TV
   Spark TV Light & Love
   Stingray Hot Country
-  Stingray Soul Storm
-  SWAC TV
-  The Reuters 60
-  The Spa
-  Today's K-Pop
-  Torque Presented By History
