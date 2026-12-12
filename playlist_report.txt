@@ -6,18 +6,18 @@ Language preference: English-only
 
 Samsung TV Plus
 ---------------
-Raw channels: 593
+Raw channels: 590
 Non-English filtered: 42
-English candidates: 551
-New unique channels added: 551
+English candidates: 548
+New unique channels added: 548
 Alternate feeds retained: 0
 
 Pluto TV
 --------
-Raw channels: 464
+Raw channels: 465
 Non-English filtered: 41
-English candidates: 423
-New unique channels added: 279
+English candidates: 424
+New unique channels added: 280
 Alternate feeds retained: 144
 
 Roku
@@ -25,15 +25,15 @@ Roku
 Raw channels: 255
 Non-English filtered: 16
 English candidates: 239
-New unique channels added: 155
-Alternate feeds retained: 84
+New unique channels added: 154
+Alternate feeds retained: 85
 
 Tubi
 ----
-Raw channels: 181
+Raw channels: 183
 Non-English filtered: 3
-English candidates: 178
-New unique channels added: 56
+English candidates: 180
+New unique channels added: 58
 Alternate feeds retained: 122
 
 Plex
@@ -144,24 +144,24 @@ MASTER PLAYLIST SUMMARY
 
 Total upstream entries: 2198
 Non-English entries filtered: 121
-Final unique English-focused channels: 1369
-Alternate feeds retained: 707
-Channels with fallback feeds: 462
+Final unique English-focused channels: 1368
+Alternate feeds retained: 708
+Channels with fallback feeds: 463
 Known-dead primaries promoted: 0
 Known-dead channels removed: 1
 
 Primary channels by source:
-  Samsung: 551
-  Pluto: 279
-  Roku: 154
-  Tubi: 56
+  Samsung: 548
+  Pluto: 280
+  Roku: 153
+  Tubi: 58
   Plex: 329
 
 Top categories:
   United States: 329
   Comedy: 63
   Kids: 58
-  Fast Tubi: 56
+  Fast Tubi: 58
   TV & Entertainment: 55
   Movies: 54
   Music: 54
@@ -170,11 +170,11 @@ Top categories:
   Action & Drama: 43
   Home & Food: 40
   Reality TV: 38
-  Sports: 36
+  Sports: 37
   Lifestyle & Pop Culture: 28
   Nature, History & Science: 28
-  News & Opinion: 26
   Reality: 26
+  News & Opinion: 23
   Classic TV: 21
   Drama: 21
   Sci-Fi & Horror: 20
@@ -208,31 +208,31 @@ Server validation is health checking only.
 Chrome/hls.js failure does NOT automatically exclude a channel.
 
 Samples tested: 60
-Server pass: 52
+Server pass: 51
 Server warning: 0
-Server fail: 8
+Server fail: 9
 
 [server-pass] Samsung - 21 Jump Street
   Manifest reachable and appears to be HLS
 [server-pass] Samsung - BBC Food
   Manifest reachable and appears to be HLS
-[server-pass] Samsung - CJ ENM K-Food & Travel
+[server-pass] Samsung - Circle
   Manifest reachable and appears to be HLS
-[server-pass] Samsung - Duck Dynasty
+[server-pass] Samsung - Dry Bar Comedy
   Manifest reachable and appears to be HLS
-[server-pass] Samsung - Heartland
+[server-pass] Samsung - Haunt TV
   Manifest reachable and appears to be HLS
-[server-pass] Samsung - Live PD Presents
+[server-pass] Samsung - Little Women: LA
   Manifest reachable and appears to be HLS
-[server-pass] Samsung - Naruto
+[server-pass] Samsung - MyTime Movie Network
   Manifest reachable and appears to be HLS
-[server-pass] Samsung - Qello Concerts by Stingray
+[server-pass] Samsung - Property Brothers
   Manifest reachable and appears to be HLS
-[server-pass] Samsung - Stingray Easy Listening
+[server-pass] Samsung - Stingray Country Greats
   Manifest reachable and appears to be HLS
-[server-pass] Samsung - The Incredible Dr. Pol
+[server-pass] Samsung - The Hill
   Manifest reachable and appears to be HLS
-[server-pass] Samsung - Vevo Country
+[server-pass] Samsung - Vevo '90s
   Manifest reachable and appears to be HLS
 [server-pass] Samsung - ZooMoo
   Manifest reachable and appears to be HLS
@@ -246,17 +246,17 @@ Server fail: 8
   Manifest reachable and appears to be HLS
 [server-pass] Pluto - Ghosts
   Manifest reachable and appears to be HLS
-[server-pass] Pluto - Little Stars Universe
+[server-pass] Pluto - Live Music
   Manifest reachable and appears to be HLS
 [server-pass] Pluto - Nikita
   Manifest reachable and appears to be HLS
-[server-pass] Pluto - Pluto TV Crime Drama
+[server-pass] Pluto - Pluto TV Crime Movies
   Manifest reachable and appears to be HLS
-[server-pass] Pluto - Pluto TV Staff Picks
+[server-pass] Pluto - Pluto TV Terror
   Manifest reachable and appears to be HLS
-[server-pass] Pluto - Star Trek: The Next Generation
+[server-pass] Pluto - Star Trek: Voyager
   Manifest reachable and appears to be HLS
-[server-pass] Pluto - Third Watch
+[server-pass] Pluto - Three's Company
   Manifest reachable and appears to be HLS
 [server-pass] Pluto - iCarly TV
   Manifest reachable and appears to be HLS
@@ -266,11 +266,11 @@ Server fail: 8
   Manifest reachable and appears to be HLS
 [server-pass] Roku - First 48
   Manifest reachable and appears to be HLS
-[server-pass] Roku - This Old House Shorts
+[server-pass] Roku - This Old House Classic
   Manifest reachable and appears to be HLS
-[server-pass] Roku - ABC7 Sarasota
+[server-pass] Roku - LaMúsica TV
   Manifest reachable and appears to be HLS
-[server-pass] Roku - Like Nastya
+[server-pass] Roku - WSMV 4 News
   Manifest reachable and appears to be HLS
 [server-pass] Roku - FreeTV Asia
   Manifest reachable and appears to be HLS
@@ -278,35 +278,35 @@ Server fail: 8
   Manifest reachable and appears to be HLS
 [server-pass] Roku - FilmRise British TV
   Manifest reachable and appears to be HLS
-[server-pass] Roku - Life with Derek
+[server-pass] Roku - Latinus
   Manifest reachable and appears to be HLS
-[server-pass] Roku - The Ed Sullivan Show
+[server-pass] Roku - The Dick Van Dyke Show
   Manifest reachable and appears to be HLS
-[server-pass] Roku - Weathernation
+[server-pass] Roku - Zona Investigación
   Manifest reachable and appears to be HLS
 [server-fail] Tubi - ACCDN
   HTTP 403
-[server-fail] Tubi - Cine EstrellaTV
-  HTTP 403
-[server-fail] Tubi - Deal or No Deal USA
-  HTTP 403
-[server-fail] Tubi - Fear Factor USA
-  HTTP 403
-[server-pass] Tubi - FOX Sports on Tubi
+[server-pass] Tubi - Classic Cinema
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - HBO Boxing
-  Manifest reachable and appears to be HLS
-[server-pass] Tubi - Love & Marriage
-  Manifest reachable and appears to be HLS
-[server-fail] Tubi - Paternity Court by MGM
+[server-fail] Tubi - Def Jam
   HTTP 403
-[server-fail] Tubi - The Biggest Loser
+[server-fail] Tubi - FilmRise Horror
   HTTP 403
-[server-pass] Tubi - Travel + Adventure
+[server-fail] Tubi - FOX LOCAL Washington DC
+  HTTP 403
+[server-fail] Tubi - Gordon Ramsay
+  HTTP 403
+[server-fail] Tubi - Jubilee
+  HTTP 403
+[server-pass] Tubi - MADtv
   Manifest reachable and appears to be HLS
-[server-fail] Tubi - WBAL Very Baltimore 11
+[server-pass] Tubi - Paws & Claws
+  Manifest reachable and appears to be HLS
+[server-fail] Tubi - The FBI Files
   HTTP 403
-[server-fail] Tubi - WUSA DC/MD/VA 9
+[server-fail] Tubi - True Crime Now
+  HTTP 403
+[server-fail] Tubi - WTXL Tallahassee
   HTTP 403
 [server-pass] Plex - 123GO!
   Manifest reachable and appears to be HLS
@@ -338,13 +338,13 @@ V4 NORMALIZED CATEGORY SUMMARY
 ================================================================
 
 Display taxonomy: 21 CarPlay categories
-Channels categorized: 1369
+Channels categorized: 1368
 Generic categories recovered from fallback metadata: 0
 United States display category: 0
 
-  News: 55
-  Local News: 23
-  Sports: 139
+  News: 52
+  Local News: 25
+  Sports: 140
   Movies: 77
   TV: 154
   Comedy: 67
@@ -362,13 +362,13 @@ United States display category: 0
   Anime: 22
   Game Shows: 29
   Westerns: 12
-  Other: 142
+  Other: 141
 
 ================================================================
 V4 OTHER CHANNEL AUDIT
 ================================================================
 
-Unresolved Other channels: 142
+Unresolved Other channels: 141
 Remaining entries are intentionally left unresolved rather than forcing a low-confidence category.
 
   Crackling Fireplace | source=Pluto | original=Season's Greetings | useful=Season's Greetings
@@ -377,21 +377,24 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   Pluto TV Mistletoe | source=Pluto | original=Season's Greetings | useful=Season's Greetings
   Lionsgate Holiday Collection | source=Roku | original=Holiday | useful=Holiday
   ACCDN | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  CBS 6 Richmond WTVR | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Chasing Criminals | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Cheddar | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Cine EstrellaTV | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Def Jam | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Family Unscripted | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  FOX 2 Detroit | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Ghosts are Real | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Hersphere | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   In the Garage | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Jesser | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Jubilee | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KCCI Very Iowa Des Moines 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KERO 23 Bakersfield | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Love & Marriage | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Lucha Plus | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   MADtv | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   NASCAR | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  NBC 26 WGBA Green Bay | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Real Madrid | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Sweet Escapes | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   The Breakfast Club on iHeartRadio | source=Tubi | original=Fast Tubi | useful=Fast Tubi
@@ -399,11 +402,7 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   The Johnny Carson Show | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   theGrio | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   UEFA.tv | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WBAL Very Baltimore 11 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WGAL Very Lancaster 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WMAR 2 Baltimore | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WMUR Very New Hampshire 9 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WUSA DC/MD/VA 9 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WTXL Tallahassee | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   365BLK [FAST] | source=Plex | original=United States | useful=United States
   A Touch of Frost | source=Plex | original=United States | useful=United States
   AddictaTV | source=Plex | original=United States | useful=United States
@@ -518,9 +517,9 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
 FINAL ENGLISH-ONLY CLEANUP
 ================================================================
 
-Channels before final cleanup: 1369
+Channels before final cleanup: 1368
 Clearly non-English channels removed: 28
-Final English-focused channels: 1341
+Final English-focused channels: 1340
 
 Removed by primary source:
   Plex: 11
@@ -570,56 +569,56 @@ Custom channels added: 1
 EPG / NOW PLAYING SUMMARY
 ================================================================
 
-Master channels: 1342
-Channels with guide data: 1267
-Channels without guide data: 75
+Master channels: 1341
+Channels with guide data: 1281
+Channels without guide data: 60
 Channels using fallback-provider guide identity: 0
 Guide window: 3 hours past through 36 hours future
 
-Samsung: 550/550 IDs matched; 4632 programmes
-Pluto: 423/423 IDs matched; 8801 programmes
-Roku: 223/224 IDs matched; 11276 programmes
-Tubi: 173/173 IDs matched; 6503 programmes
-Plex: 551/669 IDs matched; 3759 programmes
+Samsung: 547/547 IDs matched; 4570 programmes
+Pluto: 424/424 IDs matched; 8654 programmes
+Roku: 223/224 IDs matched; 6116 programmes
+Tubi: 175/175 IDs matched; 6647 programmes
+Plex: 577/669 IDs matched; 4576 programmes
 
 Sample channels without guide data:
   Curiosity Explora
-  ACL Cornhole TV
+  5-Minute Crafts
   Action Hollywood Movies
   Alternative
-  Anime 24/7
+  Camp Spoopy
   Cesar's Pack Leader TV
-  Classic Car Auctions
   Classic Rock
   Comercio TV
-  Continuum
   Corner Gas
   Cosmic Frontiers
-  Dance Moms by Lifetime
   Deal Zone Presented By History
   Delito
-  Dick Van Dyke
   Dogs Behaving Very Badly
   DREAD TV
-  Duck Dynasty by A&E
-  EarthXtra
   Easy Listening
   Eddie's Wonderland
-  Emoción Atres
   Euro Hits
   Flashback 70s
-  FreeTV Banda
   FrightFlix
-  Get.Factual
   Glewed TV
-  Go Wild
-  Hi-YAH!
   Hip-Hop/R&B
   Historias de Corazón
   History's Mysteries
   Hit List
   Legacy
   Locked On SEC
-  Military Heroes Presented By History
-  Modern Innovations by History
+  Locked On Sports Today
   Movie Music by Stingray
+  Mr. Bean
+  Mr. Bean Live Action
+  Nothin' But 90s
+  PeliMex
+  Perform by Lifetime
+  Plex24
+  Pop Adult
+  RCM
+  Remember the ‘80s
+  SLOPES
+  SLVR Sports and Entertainment (SLVR)
+  Smooth Jazz
