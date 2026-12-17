@@ -30,19 +30,19 @@ Alternate feeds retained: 84
 
 Tubi
 ----
-Raw channels: 177
+Raw channels: 176
 Non-English filtered: 3
-English candidates: 174
-New unique channels added: 52
+English candidates: 173
+New unique channels added: 51
 Alternate feeds retained: 122
 
 Plex
 ----
-Raw channels: 705
+Raw channels: 707
 Non-English filtered: 19
-English candidates: 686
-New unique channels added: 328
-Alternate feeds retained: 358
+English candidates: 688
+New unique channels added: 329
+Alternate feeds retained: 359
 
 ================================================================
 LANGUAGE FILTER SUMMARY
@@ -142,11 +142,11 @@ Plex: 19
 MASTER PLAYLIST SUMMARY
 ================================================================
 
-Total upstream entries: 2197
+Total upstream entries: 2198
 Non-English entries filtered: 121
 Final unique English-focused channels: 1366
-Alternate feeds retained: 709
-Channels with fallback feeds: 464
+Alternate feeds retained: 710
+Channels with fallback feeds: 466
 Known-dead primaries promoted: 0
 Known-dead channels removed: 1
 
@@ -154,18 +154,18 @@ Primary channels by source:
   Samsung: 551
   Pluto: 278
   Roku: 157
-  Tubi: 52
-  Plex: 328
+  Tubi: 51
+  Plex: 329
 
 Top categories:
-  United States: 328
+  United States: 329
   Comedy: 63
   Kids: 58
   TV & Entertainment: 56
   Movies: 54
   Music: 54
   Sports & Outdoors: 53
-  Fast Tubi: 52
+  Fast Tubi: 51
   Crime: 45
   Action & Drama: 44
   Home & Food: 40
@@ -208,9 +208,9 @@ Server validation is health checking only.
 Chrome/hls.js failure does NOT automatically exclude a channel.
 
 Samples tested: 60
-Server pass: 52
+Server pass: 50
 Server warning: 0
-Server fail: 8
+Server fail: 10
 
 [server-pass] Samsung - 21 Jump Street
   Manifest reachable and appears to be HLS
@@ -294,12 +294,12 @@ Server fail: 8
   HTTP 403
 [server-fail] Tubi - FOX LOCAL Washington DC
   HTTP 403
-[server-pass] Tubi - Ghosts are Real
-  Manifest reachable and appears to be HLS
+[server-fail] Tubi - Gordon Ramsay
+  HTTP 403
 [server-fail] Tubi - Jesser
   HTTP 403
-[server-pass] Tubi - Love & Marriage
-  Manifest reachable and appears to be HLS
+[server-fail] Tubi - Lucha Plus
+  HTTP 403
 [server-fail] Tubi - Paternity Court by MGM
   HTTP 403
 [server-fail] Tubi - The Biggest Loser
@@ -312,7 +312,7 @@ Server fail: 8
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Bizaar
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Cosmic Frontiers
+[server-pass] Plex - Creator TV
   Manifest reachable and appears to be HLS
 [server-pass] Plex - FEVA TV
   Manifest reachable and appears to be HLS
@@ -326,7 +326,7 @@ Server fail: 8
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Sheriffs: El Dorado County
   Manifest reachable and appears to be HLS
-[server-pass] Plex - That Girl
+[server-pass] Plex - Tennis+
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Tribunal Justice
   Manifest reachable and appears to be HLS
@@ -342,9 +342,9 @@ Channels categorized: 1366
 Generic categories recovered from fallback metadata: 0
 United States display category: 0
 
-  News: 51
-  Local News: 23
-  Sports: 141
+  News: 52
+  Local News: 22
+  Sports: 142
   Movies: 77
   TV: 156
   Comedy: 67
@@ -362,13 +362,13 @@ United States display category: 0
   Anime: 22
   Game Shows: 29
   Westerns: 12
-  Other: 137
+  Other: 136
 
 ================================================================
 V4 OTHER CHANNEL AUDIT
 ================================================================
 
-Unresolved Other channels: 137
+Unresolved Other channels: 136
 Remaining entries are intentionally left unresolved rather than forcing a low-confidence category.
 
   Crackling Fireplace | source=Pluto | original=Season's Greetings | useful=Season's Greetings
@@ -387,8 +387,7 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   In the Garage | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Jesser | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Jubilee | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KGW Portland 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KING Seattle 5 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KCCI Very Iowa Des Moines 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Love & Marriage | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Lucha Plus | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   MADtv | source=Tubi | original=Fast Tubi | useful=Fast Tubi
@@ -419,7 +418,6 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   Caught in Providence | source=Plex | original=United States | useful=United States
   Christmas Plus | source=Plex | original=United States | useful=United States
   Cine Romántico | source=Plex | original=United States | useful=United States
-  Circle Country | source=Plex | original=United States | useful=United States
   Classic Car Auctions | source=Plex | original=United States | useful=United States
   Clic | source=Plex | original=United States | useful=United States
   CombaTV | source=Plex | original=United States | useful=United States
@@ -431,6 +429,7 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   Emoción Atres | source=Plex | original=United States | useful=United States
   Entertains | source=Plex | original=United States | useful=United States
   Extreme Jobs | source=Plex | original=United States | useful=United States
+  F is for Family | source=Plex | original=United States | useful=United States
   FEVA TV | source=Plex | original=United States | useful=United States
   Fifth Gear (UK) | source=Plex | original=United States | useful=United States
   FrightFlix | source=Plex | original=United States | useful=United States
@@ -571,11 +570,11 @@ Channels without guide data: 1
 Channels using fallback-provider guide identity: 0
 Guide window: 3 hours past through 36 hours future
 
-Samsung: 550/550 IDs matched; 4703 programmes
-Pluto: 423/423 IDs matched; 8698 programmes
-Roku: 227/227 IDs matched; 11253 programmes
-Tubi: 169/169 IDs matched; 7418 programmes
-Plex: 669/669 IDs matched; 23220 programmes
+Samsung: 550/550 IDs matched; 4682 programmes
+Pluto: 423/423 IDs matched; 8730 programmes
+Roku: 227/227 IDs matched; 10910 programmes
+Tubi: 168/168 IDs matched; 8261 programmes
+Plex: 671/671 IDs matched; 25460 programmes
 
 Sample channels without guide data:
   Schwab Network
