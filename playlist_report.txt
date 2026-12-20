@@ -208,9 +208,9 @@ Server validation is health checking only.
 Chrome/hls.js failure does NOT automatically exclude a channel.
 
 Samples tested: 60
-Server pass: 50
+Server pass: 54
 Server warning: 0
-Server fail: 10
+Server fail: 6
 
 [server-pass] Samsung - 21 Jump Street
   Manifest reachable and appears to be HLS
@@ -284,20 +284,20 @@ Server fail: 10
   Manifest reachable and appears to be HLS
 [server-pass] Roku - Zona Investigación
   Manifest reachable and appears to be HLS
-[server-fail] Tubi - ACCDN
+[server-fail] Tubi - 25 News KXXV / KRHD
   HTTP 403
-[server-pass] Tubi - Classic Cinema
+[server-fail] Tubi - Cine EstrellaTV
+  HTTP 403
+[server-pass] Tubi - Crime Cults Killers
   Manifest reachable and appears to be HLS
-[server-fail] Tubi - Deal or No Deal USA
-  HTTP 403
-[server-fail] Tubi - Fear Factor USA
-  HTTP 403
-[server-fail] Tubi - FOX LOCAL Washington DC
-  HTTP 403
-[server-pass] Tubi - Ghosts are Real
+[server-pass] Tubi - Family Unscripted
   Manifest reachable and appears to be HLS
-[server-fail] Tubi - Jesser
+[server-fail] Tubi - FOX LOCAL New York
   HTTP 403
+[server-pass] Tubi - Generation Drama
+  Manifest reachable and appears to be HLS
+[server-pass] Tubi - In the Garage
+  Manifest reachable and appears to be HLS
 [server-pass] Tubi - Love & Marriage
   Manifest reachable and appears to be HLS
 [server-fail] Tubi - Paternity Court by MGM
@@ -328,10 +328,10 @@ Server fail: 10
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Tennis+
   Manifest reachable and appears to be HLS
-[server-fail] Plex - Tribeca Channel
-  HTTP 429
-[server-fail] Plex - Éxitos del Momento
-  HTTP 429
+[server-pass] Plex - Tribeca Channel
+  Manifest reachable and appears to be HLS
+[server-pass] Plex - Éxitos del Momento
+  Manifest reachable and appears to be HLS
 
 ================================================================
 V4 NORMALIZED CATEGORY SUMMARY
@@ -342,7 +342,7 @@ Channels categorized: 1367
 Generic categories recovered from fallback metadata: 0
 United States display category: 0
 
-  News: 51
+  News: 52
   Local News: 23
   Sports: 142
   Movies: 77
@@ -362,13 +362,13 @@ United States display category: 0
   Anime: 22
   Game Shows: 29
   Westerns: 12
-  Other: 137
+  Other: 136
 
 ================================================================
 V4 OTHER CHANNEL AUDIT
 ================================================================
 
-Unresolved Other channels: 137
+Unresolved Other channels: 136
 Remaining entries are intentionally left unresolved rather than forcing a low-confidence category.
 
   Crackling Fireplace | source=Pluto | original=Season's Greetings | useful=Season's Greetings
@@ -387,8 +387,7 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   In the Garage | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Jesser | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Jubilee | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KGW Portland 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KING Seattle 5 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  KRIS6 Corpus Christi | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Love & Marriage | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Lucha Plus | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   MADtv | source=Tubi | original=Fast Tubi | useful=Fast Tubi
@@ -571,11 +570,11 @@ Channels without guide data: 1
 Channels using fallback-provider guide identity: 0
 Guide window: 3 hours past through 36 hours future
 
-Samsung: 550/550 IDs matched; 4722 programmes
-Pluto: 425/425 IDs matched; 8736 programmes
-Roku: 227/227 IDs matched; 10945 programmes
-Tubi: 169/169 IDs matched; 7884 programmes
-Plex: 671/671 IDs matched; 25073 programmes
+Samsung: 550/550 IDs matched; 4606 programmes
+Pluto: 425/425 IDs matched; 8666 programmes
+Roku: 227/227 IDs matched; 10885 programmes
+Tubi: 169/169 IDs matched; 7851 programmes
+Plex: 671/671 IDs matched; 25300 programmes
 
 Sample channels without guide data:
   Schwab Network
