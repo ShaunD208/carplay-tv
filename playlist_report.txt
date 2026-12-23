@@ -22,11 +22,11 @@ Alternate feeds retained: 145
 
 Roku
 ----
-Raw channels: 258
+Raw channels: 262
 Non-English filtered: 16
-English candidates: 242
-New unique channels added: 157
-Alternate feeds retained: 85
+English candidates: 246
+New unique channels added: 160
+Alternate feeds retained: 86
 
 Tubi
 ----
@@ -41,8 +41,8 @@ Plex
 Raw channels: 707
 Non-English filtered: 19
 English candidates: 688
-New unique channels added: 328
-Alternate feeds retained: 360
+New unique channels added: 327
+Alternate feeds retained: 361
 
 ================================================================
 LANGUAGE FILTER SUMMARY
@@ -142,27 +142,27 @@ Plex: 19
 MASTER PLAYLIST SUMMARY
 ================================================================
 
-Total upstream entries: 2300
+Total upstream entries: 2304
 Non-English entries filtered: 121
-Final unique English-focused channels: 1465
-Alternate feeds retained: 713
-Channels with fallback feeds: 468
+Final unique English-focused channels: 1467
+Alternate feeds retained: 715
+Channels with fallback feeds: 469
 Known-dead primaries promoted: 0
 Known-dead channels removed: 1
 
 Primary channels by source:
   Samsung: 551
   Pluto: 280
-  Roku: 156
+  Roku: 159
   Tubi: 150
-  Plex: 328
+  Plex: 327
 
 Top categories:
-  United States: 328
+  United States: 327
   Fast Tubi: 150
-  Comedy: 63
+  Comedy: 64
   Kids: 58
-  TV & Entertainment: 55
+  TV & Entertainment: 57
   Movies: 54
   Music: 54
   Sports & Outdoors: 53
@@ -208,9 +208,9 @@ Server validation is health checking only.
 Chrome/hls.js failure does NOT automatically exclude a channel.
 
 Samples tested: 60
-Server pass: 46
+Server pass: 49
 Server warning: 0
-Server fail: 14
+Server fail: 11
 
 [server-pass] Samsung - 21 Jump Street
   Manifest reachable and appears to be HLS
@@ -270,17 +270,17 @@ Server fail: 14
   Manifest reachable and appears to be HLS
 [server-pass] Roku - iHeartCountry Classics
   Manifest reachable and appears to be HLS
-[server-pass] Roku - WBTV News 3
+[server-pass] Roku - WSMV 4 News
   Manifest reachable and appears to be HLS
 [server-pass] Roku - FreeTV Asia
   Manifest reachable and appears to be HLS
-[server-pass] Roku - ViX Lo Mejor de Liga MX
+[server-pass] Roku - Xena
   Manifest reachable and appears to be HLS
 [server-pass] Roku - EMOCIÓN ATRES TV
   Manifest reachable and appears to be HLS
-[server-pass] Roku - JoySauce Network
+[server-pass] Roku - Jorge Ramos: Asi Veo Las Cosas
   Manifest reachable and appears to be HLS
-[server-pass] Roku - The Dick Van Dyke Show
+[server-pass] Roku - Stingray Zen Life
   Manifest reachable and appears to be HLS
 [server-pass] Roku - Zona Investigación
   Manifest reachable and appears to be HLS
@@ -310,35 +310,35 @@ Server fail: 14
   HTTP 403
 [server-pass] Plex - 123GO!
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Bizaar
+[server-pass] Plex - BlackPix
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Court TV Legendary Trials
+[server-pass] Plex - Creator TV
   Manifest reachable and appears to be HLS
-[server-pass] Plex - FEVA TV
+[server-pass] Plex - Fifth Gear (UK)
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Greatest Holiday Hits
+[server-pass] Plex - Green Acres
   Manifest reachable and appears to be HLS
-[server-pass] Plex - JoySauce
+[server-pass] Plex - Jubao
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Metal.Rocks
+[server-pass] Plex - MGM Presents: Action
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Paranormal Files
+[server-pass] Plex - PBS Retro
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Shemaroo Bollywood
+[server-pass] Plex - Sheriffs: El Dorado County
   Manifest reachable and appears to be HLS
-[server-fail] Plex - Tennis+
-  HTTP 429
-[server-fail] Plex - Tribeca Channel
-  HTTP 429
-[server-fail] Plex - Éxitos del Momento
-  HTTP 429
+[server-pass] Plex - That Girl
+  Manifest reachable and appears to be HLS
+[server-pass] Plex - Tribunal Justice
+  Manifest reachable and appears to be HLS
+[server-pass] Plex - Éxitos del Momento
+  Manifest reachable and appears to be HLS
 
 ================================================================
 V4 NORMALIZED CATEGORY SUMMARY
 ================================================================
 
 Display taxonomy: 21 CarPlay categories
-Channels categorized: 1465
+Channels categorized: 1467
 Generic categories recovered from fallback metadata: 0
 United States display category: 0
 
@@ -346,8 +346,8 @@ United States display category: 0
   Local News: 44
   Sports: 142
   Movies: 77
-  TV: 156
-  Comedy: 67
+  TV: 158
+  Comedy: 68
   Crime: 72
   Reality: 104
   Classics: 44
@@ -362,13 +362,13 @@ United States display category: 0
   Anime: 22
   Game Shows: 29
   Westerns: 12
-  Other: 197
+  Other: 196
 
 ================================================================
 V4 OTHER CHANNEL AUDIT
 ================================================================
 
-Unresolved Other channels: 197
+Unresolved Other channels: 196
 Remaining entries are intentionally left unresolved rather than forcing a low-confidence category.
 
   Crackling Fireplace | source=Pluto | original=Season's Greetings | useful=Season's Greetings
@@ -462,7 +462,6 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   WXMI FOX 17 West Michigan | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   365BLK [FAST] | source=Plex | original=United States | useful=United States
   A Touch of Frost | source=Plex | original=United States | useful=United States
-  AddictaTV | source=Plex | original=United States | useful=United States
   AfroLandTV | source=Plex | original=United States | useful=United States
   Aliwko | source=Plex | original=United States | useful=United States
   Alternative | source=Plex | original=United States | useful=United States
@@ -498,7 +497,6 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   GET | source=Plex | original=United States | useful=United States
   Glewed TV | source=Plex | original=United States | useful=United States
   Hi-YAH! | source=Plex | original=United States | useful=United States
-  Historias de Corazón | source=Plex | original=United States | useful=United States
   Hit List | source=Plex | original=United States | useful=United States
   Ice Pilots NWT | source=Plex | original=United States | useful=United States
   INTER 24/7 | source=Plex | original=United States | useful=United States
@@ -563,6 +561,7 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   Vikings | source=Plex | original=United States | useful=United States
   VR+ | source=Plex | original=United States | useful=United States
   WAPA+ | source=Plex | original=United States | useful=United States
+  WCNC | source=Plex | original=United States | useful=United States
   Wedotv Amor Piel Salvaje | source=Plex | original=United States | useful=United States
   Wonder | source=Plex | original=United States | useful=United States
   World Rally Championship | source=Plex | original=United States | useful=United States
@@ -573,9 +572,9 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
 FINAL ENGLISH-ONLY CLEANUP
 ================================================================
 
-Channels before final cleanup: 1465
+Channels before final cleanup: 1467
 Clearly non-English channels removed: 28
-Final English-focused channels: 1437
+Final English-focused channels: 1439
 
 Removed by primary source:
   Plex: 11
@@ -625,17 +624,17 @@ Custom channels added: 1
 EPG / NOW PLAYING SUMMARY
 ================================================================
 
-Master channels: 1438
-Channels with guide data: 1437
+Master channels: 1440
+Channels with guide data: 1439
 Channels without guide data: 1
 Channels using fallback-provider guide identity: 0
 Guide window: 3 hours past through 36 hours future
 
-Samsung: 550/550 IDs matched; 4712 programmes
-Pluto: 425/425 IDs matched; 8867 programmes
-Roku: 226/227 IDs matched; 11333 programmes
-Tubi: 268/268 IDs matched; 12116 programmes
-Plex: 671/671 IDs matched; 25262 programmes
+Samsung: 550/550 IDs matched; 4676 programmes
+Pluto: 425/425 IDs matched; 8783 programmes
+Roku: 231/231 IDs matched; 11615 programmes
+Tubi: 268/268 IDs matched; 12244 programmes
+Plex: 671/671 IDs matched; 25308 programmes
 
 Sample channels without guide data:
   Schwab Network
