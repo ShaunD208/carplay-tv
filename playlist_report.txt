@@ -22,18 +22,18 @@ Alternate feeds retained: 145
 
 Roku
 ----
-Raw channels: 262
+Raw channels: 263
 Non-English filtered: 16
-English candidates: 246
-New unique channels added: 160
+English candidates: 247
+New unique channels added: 161
 Alternate feeds retained: 86
 
 Tubi
 ----
-Raw channels: 179
+Raw channels: 177
 Non-English filtered: 3
-English candidates: 176
-New unique channels added: 54
+English candidates: 174
+New unique channels added: 52
 Alternate feeds retained: 122
 
 Plex
@@ -142,9 +142,9 @@ Plex: 19
 MASTER PLAYLIST SUMMARY
 ================================================================
 
-Total upstream entries: 2207
+Total upstream entries: 2206
 Non-English entries filtered: 121
-Final unique English-focused channels: 1371
+Final unique English-focused channels: 1370
 Alternate feeds retained: 714
 Channels with fallback feeds: 468
 Known-dead primaries promoted: 0
@@ -153,19 +153,19 @@ Known-dead channels removed: 1
 Primary channels by source:
   Samsung: 551
   Pluto: 280
-  Roku: 159
-  Tubi: 54
+  Roku: 160
+  Tubi: 52
   Plex: 327
 
 Top categories:
   United States: 327
   Comedy: 64
   Kids: 58
-  TV & Entertainment: 57
+  TV & Entertainment: 58
   Movies: 54
   Music: 54
-  Fast Tubi: 54
   Sports & Outdoors: 53
+  Fast Tubi: 52
   Crime: 45
   Action & Drama: 44
   Home & Food: 40
@@ -208,9 +208,9 @@ Server validation is health checking only.
 Chrome/hls.js failure does NOT automatically exclude a channel.
 
 Samples tested: 60
-Server pass: 52
+Server pass: 51
 Server warning: 0
-Server fail: 8
+Server fail: 9
 
 [server-pass] Samsung - 21 Jump Street
   Manifest reachable and appears to be HLS
@@ -268,19 +268,19 @@ Server fail: 8
   Manifest reachable and appears to be HLS
 [server-pass] Roku - Space Live
   Manifest reachable and appears to be HLS
-[server-pass] Roku - iHeartCountry Classics
+[server-pass] Roku - LaMúsica TV
   Manifest reachable and appears to be HLS
 [server-pass] Roku - WSMV 4 News
   Manifest reachable and appears to be HLS
-[server-pass] Roku - FreeTV Asia
+[server-pass] Roku - FreeTV Clásico
   Manifest reachable and appears to be HLS
 [server-pass] Roku - Xena
   Manifest reachable and appears to be HLS
-[server-pass] Roku - EMOCIÓN ATRES TV
+[server-pass] Roku - FGTeeV
   Manifest reachable and appears to be HLS
-[server-pass] Roku - Jorge Ramos: Asi Veo Las Cosas
+[server-pass] Roku - JoySauce Network
   Manifest reachable and appears to be HLS
-[server-pass] Roku - Stingray Zen Life
+[server-pass] Roku - The Dick Van Dyke Show
   Manifest reachable and appears to be HLS
 [server-pass] Roku - Zona Investigación
   Manifest reachable and appears to be HLS
@@ -288,26 +288,26 @@ Server fail: 8
   HTTP 403
 [server-pass] Tubi - Classic Cinema
   Manifest reachable and appears to be HLS
-[server-fail] Tubi - Def Jam
+[server-fail] Tubi - Deal or No Deal USA
   HTTP 403
 [server-fail] Tubi - Fear Factor USA
   HTTP 403
-[server-fail] Tubi - FOX LOCAL Washington DC
-  HTTP 403
+[server-pass] Tubi - FOX Sports on Tubi
+  Manifest reachable and appears to be HLS
 [server-fail] Tubi - Gordon Ramsay
   HTTP 403
 [server-fail] Tubi - Jubilee
   HTTP 403
-[server-pass] Tubi - Love & Marriage
-  Manifest reachable and appears to be HLS
-[server-fail] Tubi - Paternity Court by MGM
+[server-fail] Tubi - NASCAR
   HTTP 403
-[server-pass] Tubi - Sweet Escapes
+[server-pass] Tubi - Retro Black Laughs
   Manifest reachable and appears to be HLS
-[server-fail] Tubi - theGrio
+[server-fail] Tubi - The Johnny Carson Show
   HTTP 403
-[server-pass] Tubi - Welcome Home
-  Manifest reachable and appears to be HLS
+[server-fail] Tubi - UEFA.tv
+  HTTP 403
+[server-fail] Tubi - WXII Very Carolina 12
+  HTTP 403
 [server-pass] Plex - 123GO!
   Manifest reachable and appears to be HLS
 [server-pass] Plex - BlackPix
@@ -338,15 +338,15 @@ V4 NORMALIZED CATEGORY SUMMARY
 ================================================================
 
 Display taxonomy: 21 CarPlay categories
-Channels categorized: 1371
+Channels categorized: 1370
 Generic categories recovered from fallback metadata: 0
 United States display category: 0
 
   News: 51
-  Local News: 24
+  Local News: 23
   Sports: 142
   Movies: 77
-  TV: 158
+  TV: 159
   Comedy: 68
   Crime: 72
   Reality: 104
@@ -362,13 +362,13 @@ United States display category: 0
   Anime: 22
   Game Shows: 29
   Westerns: 12
-  Other: 137
+  Other: 136
 
 ================================================================
 V4 OTHER CHANNEL AUDIT
 ================================================================
 
-Unresolved Other channels: 137
+Unresolved Other channels: 136
 Remaining entries are intentionally left unresolved rather than forcing a low-confidence category.
 
   Crackling Fireplace | source=Pluto | original=Season's Greetings | useful=Season's Greetings
@@ -387,9 +387,6 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   In the Garage | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Jesser | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Jubilee | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KCRA Very Sacramento 3 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KSBW Very Monterey 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KXTV Sacramento ABC10 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Love & Marriage | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Lucha Plus | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   MADtv | source=Tubi | original=Fast Tubi | useful=Fast Tubi
@@ -401,6 +398,8 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   The Johnny Carson Show | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   theGrio | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   UEFA.tv | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WFMY Greensboro 2 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WSOC Charlotte | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   365BLK [FAST] | source=Plex | original=United States | useful=United States
   A Touch of Frost | source=Plex | original=United States | useful=United States
   AfroLandTV | source=Plex | original=United States | useful=United States
@@ -513,9 +512,9 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
 FINAL ENGLISH-ONLY CLEANUP
 ================================================================
 
-Channels before final cleanup: 1371
+Channels before final cleanup: 1370
 Clearly non-English channels removed: 28
-Final English-focused channels: 1343
+Final English-focused channels: 1342
 
 Removed by primary source:
   Plex: 11
@@ -565,17 +564,17 @@ Custom channels added: 1
 EPG / NOW PLAYING SUMMARY
 ================================================================
 
-Master channels: 1344
-Channels with guide data: 1343
+Master channels: 1343
+Channels with guide data: 1342
 Channels without guide data: 1
 Channels using fallback-provider guide identity: 0
 Guide window: 3 hours past through 36 hours future
 
-Samsung: 550/550 IDs matched; 4684 programmes
-Pluto: 425/425 IDs matched; 8823 programmes
-Roku: 231/231 IDs matched; 11703 programmes
-Tubi: 171/171 IDs matched; 8362 programmes
-Plex: 671/671 IDs matched; 24746 programmes
+Samsung: 550/550 IDs matched; 4637 programmes
+Pluto: 425/425 IDs matched; 8713 programmes
+Roku: 232/232 IDs matched; 11709 programmes
+Tubi: 169/169 IDs matched; 8239 programmes
+Plex: 670/671 IDs matched; 24784 programmes
 
 Sample channels without guide data:
   Schwab Network
