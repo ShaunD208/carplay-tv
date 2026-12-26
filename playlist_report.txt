@@ -30,18 +30,18 @@ Alternate feeds retained: 86
 
 Tubi
 ----
-Raw channels: 177
+Raw channels: 181
 Non-English filtered: 3
-English candidates: 174
-New unique channels added: 52
+English candidates: 178
+New unique channels added: 56
 Alternate feeds retained: 122
 
 Plex
 ----
-Raw channels: 707
+Raw channels: 703
 Non-English filtered: 19
-English candidates: 688
-New unique channels added: 327
+English candidates: 684
+New unique channels added: 323
 Alternate feeds retained: 361
 
 ================================================================
@@ -154,18 +154,18 @@ Primary channels by source:
   Samsung: 551
   Pluto: 280
   Roku: 160
-  Tubi: 52
-  Plex: 327
+  Tubi: 56
+  Plex: 323
 
 Top categories:
-  United States: 327
+  United States: 323
   Comedy: 64
   Kids: 58
   TV & Entertainment: 58
+  Fast Tubi: 56
   Movies: 54
   Music: 54
   Sports & Outdoors: 53
-  Fast Tubi: 52
   Crime: 45
   Action & Drama: 44
   Home & Food: 40
@@ -208,9 +208,9 @@ Server validation is health checking only.
 Chrome/hls.js failure does NOT automatically exclude a channel.
 
 Samples tested: 60
-Server pass: 51
+Server pass: 52
 Server warning: 0
-Server fail: 9
+Server fail: 8
 
 [server-pass] Samsung - 21 Jump Street
   Manifest reachable and appears to be HLS
@@ -286,49 +286,49 @@ Server fail: 9
   Manifest reachable and appears to be HLS
 [server-fail] Tubi - ACCDN
   HTTP 403
-[server-pass] Tubi - Classic Cinema
-  Manifest reachable and appears to be HLS
+[server-fail] Tubi - Cine EstrellaTV
+  HTTP 403
 [server-fail] Tubi - Deal or No Deal USA
   HTTP 403
 [server-fail] Tubi - Fear Factor USA
   HTTP 403
 [server-pass] Tubi - FOX Sports on Tubi
   Manifest reachable and appears to be HLS
-[server-fail] Tubi - Gordon Ramsay
-  HTTP 403
-[server-fail] Tubi - Jubilee
-  HTTP 403
-[server-fail] Tubi - NASCAR
-  HTTP 403
-[server-pass] Tubi - Retro Black Laughs
+[server-pass] Tubi - HBO Boxing
   Manifest reachable and appears to be HLS
-[server-fail] Tubi - The Johnny Carson Show
+[server-pass] Tubi - Love & Marriage
+  Manifest reachable and appears to be HLS
+[server-fail] Tubi - Paternity Court by MGM
   HTTP 403
-[server-fail] Tubi - UEFA.tv
+[server-fail] Tubi - The Biggest Loser
   HTTP 403
-[server-fail] Tubi - WXII Very Carolina 12
+[server-pass] Tubi - Travel + Adventure
+  Manifest reachable and appears to be HLS
+[server-fail] Tubi - WBAL Very Baltimore 11
+  HTTP 403
+[server-fail] Tubi - WUSA DC/MD/VA 9
   HTTP 403
 [server-pass] Plex - 123GO!
   Manifest reachable and appears to be HLS
-[server-pass] Plex - BlackPix
+[server-pass] Plex - Bizaar
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Creator TV
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Fifth Gear (UK)
+[server-pass] Plex - FEVA TV
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Green Acres
+[server-pass] Plex - Great British Menu
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Jubao
+[server-pass] Plex - Journy
   Manifest reachable and appears to be HLS
-[server-pass] Plex - MGM Presents: Action
+[server-pass] Plex - Metal.Rocks
   Manifest reachable and appears to be HLS
-[server-pass] Plex - PBS Retro
+[server-pass] Plex - Pac-12 Insider
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Sheriffs: El Dorado County
+[server-pass] Plex - Scream Factory TV
   Manifest reachable and appears to be HLS
-[server-pass] Plex - That Girl
+[server-pass] Plex - Telemundo al Dia
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Tribunal Justice
+[server-pass] Plex - Trailers From Hell
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Éxitos del Momento
   Manifest reachable and appears to be HLS
@@ -343,7 +343,7 @@ Generic categories recovered from fallback metadata: 0
 United States display category: 0
 
   News: 51
-  Local News: 23
+  Local News: 20
   Sports: 142
   Movies: 77
   TV: 159
@@ -362,13 +362,13 @@ United States display category: 0
   Anime: 22
   Game Shows: 29
   Westerns: 12
-  Other: 136
+  Other: 139
 
 ================================================================
 V4 OTHER CHANNEL AUDIT
 ================================================================
 
-Unresolved Other channels: 136
+Unresolved Other channels: 139
 Remaining entries are intentionally left unresolved rather than forcing a low-confidence category.
 
   Crackling Fireplace | source=Pluto | original=Season's Greetings | useful=Season's Greetings
@@ -377,6 +377,7 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   Pluto TV Mistletoe | source=Pluto | original=Season's Greetings | useful=Season's Greetings
   Lionsgate Holiday Collection | source=Roku | original=Holiday | useful=Holiday
   ACCDN | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  CBS 6 Richmond WTVR | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Chasing Criminals | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Cheddar | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Cine EstrellaTV | source=Tubi | original=Fast Tubi | useful=Fast Tubi
@@ -398,8 +399,11 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   The Johnny Carson Show | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   theGrio | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   UEFA.tv | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WFMY Greensboro 2 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WSOC Charlotte | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WBAL Very Baltimore 11 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WGAL Very Lancaster 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WMAR 2 Baltimore | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WMUR Very New Hampshire 9 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WUSA DC/MD/VA 9 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   365BLK [FAST] | source=Plex | original=United States | useful=United States
   A Touch of Frost | source=Plex | original=United States | useful=United States
   AfroLandTV | source=Plex | original=United States | useful=United States
@@ -501,7 +505,6 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   Vikings | source=Plex | original=United States | useful=United States
   VR+ | source=Plex | original=United States | useful=United States
   WAPA+ | source=Plex | original=United States | useful=United States
-  WCNC | source=Plex | original=United States | useful=United States
   Wedotv Amor Piel Salvaje | source=Plex | original=United States | useful=United States
   Wonder | source=Plex | original=United States | useful=United States
   World Rally Championship | source=Plex | original=United States | useful=United States
@@ -570,11 +573,11 @@ Channels without guide data: 1
 Channels using fallback-provider guide identity: 0
 Guide window: 3 hours past through 36 hours future
 
-Samsung: 550/550 IDs matched; 4637 programmes
-Pluto: 425/425 IDs matched; 8713 programmes
-Roku: 232/232 IDs matched; 11709 programmes
-Tubi: 169/169 IDs matched; 8239 programmes
-Plex: 670/671 IDs matched; 24784 programmes
+Samsung: 550/550 IDs matched; 4701 programmes
+Pluto: 425/425 IDs matched; 8762 programmes
+Roku: 232/232 IDs matched; 11493 programmes
+Tubi: 173/173 IDs matched; 8378 programmes
+Plex: 667/667 IDs matched; 24920 programmes
 
 Sample channels without guide data:
   Schwab Network
