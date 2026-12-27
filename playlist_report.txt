@@ -30,10 +30,10 @@ Alternate feeds retained: 86
 
 Tubi
 ----
-Raw channels: 181
+Raw channels: 177
 Non-English filtered: 3
-English candidates: 178
-New unique channels added: 56
+English candidates: 174
+New unique channels added: 52
 Alternate feeds retained: 122
 
 Plex
@@ -142,9 +142,9 @@ Plex: 19
 MASTER PLAYLIST SUMMARY
 ================================================================
 
-Total upstream entries: 2206
+Total upstream entries: 2202
 Non-English entries filtered: 121
-Final unique English-focused channels: 1370
+Final unique English-focused channels: 1366
 Alternate feeds retained: 714
 Channels with fallback feeds: 468
 Known-dead primaries promoted: 0
@@ -154,7 +154,7 @@ Primary channels by source:
   Samsung: 551
   Pluto: 280
   Roku: 160
-  Tubi: 56
+  Tubi: 52
   Plex: 323
 
 Top categories:
@@ -162,10 +162,10 @@ Top categories:
   Comedy: 64
   Kids: 58
   TV & Entertainment: 58
-  Fast Tubi: 56
   Movies: 54
   Music: 54
   Sports & Outdoors: 53
+  Fast Tubi: 52
   Crime: 45
   Action & Drama: 44
   Home & Food: 40
@@ -208,9 +208,9 @@ Server validation is health checking only.
 Chrome/hls.js failure does NOT automatically exclude a channel.
 
 Samples tested: 60
-Server pass: 52
+Server pass: 51
 Server warning: 0
-Server fail: 8
+Server fail: 9
 
 [server-pass] Samsung - 21 Jump Street
   Manifest reachable and appears to be HLS
@@ -286,27 +286,27 @@ Server fail: 8
   Manifest reachable and appears to be HLS
 [server-fail] Tubi - ACCDN
   HTTP 403
-[server-fail] Tubi - Cine EstrellaTV
-  HTTP 403
+[server-pass] Tubi - Classic Cinema
+  Manifest reachable and appears to be HLS
 [server-fail] Tubi - Deal or No Deal USA
   HTTP 403
 [server-fail] Tubi - Fear Factor USA
   HTTP 403
 [server-pass] Tubi - FOX Sports on Tubi
   Manifest reachable and appears to be HLS
-[server-pass] Tubi - HBO Boxing
-  Manifest reachable and appears to be HLS
-[server-pass] Tubi - Love & Marriage
-  Manifest reachable and appears to be HLS
-[server-fail] Tubi - Paternity Court by MGM
+[server-fail] Tubi - Gordon Ramsay
   HTTP 403
-[server-fail] Tubi - The Biggest Loser
+[server-fail] Tubi - Jubilee
   HTTP 403
-[server-pass] Tubi - Travel + Adventure
+[server-fail] Tubi - NASCAR
+  HTTP 403
+[server-pass] Tubi - Retro Black Laughs
   Manifest reachable and appears to be HLS
-[server-fail] Tubi - WBAL Very Baltimore 11
+[server-fail] Tubi - The Johnny Carson Show
   HTTP 403
-[server-fail] Tubi - WUSA DC/MD/VA 9
+[server-fail] Tubi - UEFA.tv
+  HTTP 403
+[server-fail] Tubi - WXII Very Carolina 12
   HTTP 403
 [server-pass] Plex - 123GO!
   Manifest reachable and appears to be HLS
@@ -338,7 +338,7 @@ V4 NORMALIZED CATEGORY SUMMARY
 ================================================================
 
 Display taxonomy: 21 CarPlay categories
-Channels categorized: 1370
+Channels categorized: 1366
 Generic categories recovered from fallback metadata: 0
 United States display category: 0
 
@@ -362,13 +362,13 @@ United States display category: 0
   Anime: 22
   Game Shows: 29
   Westerns: 12
-  Other: 139
+  Other: 135
 
 ================================================================
 V4 OTHER CHANNEL AUDIT
 ================================================================
 
-Unresolved Other channels: 139
+Unresolved Other channels: 135
 Remaining entries are intentionally left unresolved rather than forcing a low-confidence category.
 
   Crackling Fireplace | source=Pluto | original=Season's Greetings | useful=Season's Greetings
@@ -377,7 +377,6 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   Pluto TV Mistletoe | source=Pluto | original=Season's Greetings | useful=Season's Greetings
   Lionsgate Holiday Collection | source=Roku | original=Holiday | useful=Holiday
   ACCDN | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  CBS 6 Richmond WTVR | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Chasing Criminals | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Cheddar | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Cine EstrellaTV | source=Tubi | original=Fast Tubi | useful=Fast Tubi
@@ -399,11 +398,8 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   The Johnny Carson Show | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   theGrio | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   UEFA.tv | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WBAL Very Baltimore 11 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WGAL Very Lancaster 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WMAR 2 Baltimore | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WMUR Very New Hampshire 9 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WUSA DC/MD/VA 9 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WFMY Greensboro 2 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  WSOC Charlotte | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   365BLK [FAST] | source=Plex | original=United States | useful=United States
   A Touch of Frost | source=Plex | original=United States | useful=United States
   AfroLandTV | source=Plex | original=United States | useful=United States
@@ -515,9 +511,9 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
 FINAL ENGLISH-ONLY CLEANUP
 ================================================================
 
-Channels before final cleanup: 1370
+Channels before final cleanup: 1366
 Clearly non-English channels removed: 28
-Final English-focused channels: 1342
+Final English-focused channels: 1338
 
 Removed by primary source:
   Plex: 11
@@ -567,17 +563,17 @@ Custom channels added: 1
 EPG / NOW PLAYING SUMMARY
 ================================================================
 
-Master channels: 1343
-Channels with guide data: 1342
+Master channels: 1339
+Channels with guide data: 1338
 Channels without guide data: 1
 Channels using fallback-provider guide identity: 0
 Guide window: 3 hours past through 36 hours future
 
-Samsung: 550/550 IDs matched; 4701 programmes
-Pluto: 425/425 IDs matched; 8762 programmes
-Roku: 232/232 IDs matched; 11493 programmes
-Tubi: 173/173 IDs matched; 8378 programmes
-Plex: 667/667 IDs matched; 24920 programmes
+Samsung: 550/550 IDs matched; 4677 programmes
+Pluto: 425/425 IDs matched; 8760 programmes
+Roku: 232/232 IDs matched; 11419 programmes
+Tubi: 169/169 IDs matched; 8147 programmes
+Plex: 667/667 IDs matched; 25178 programmes
 
 Sample channels without guide data:
   Schwab Network
