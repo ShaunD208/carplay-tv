@@ -7,10 +7,10 @@ Language preference: English-only
 Samsung TV Plus
 ---------------
 Raw channels: 815
-Non-English filtered: 7
-English candidates: 808
-New unique channels added: 807
-Alternate feeds retained: 1
+Non-English filtered: 41
+English candidates: 774
+New unique channels added: 774
+Alternate feeds retained: 0
 
 Pluto TV
 --------
@@ -22,42 +22,55 @@ Alternate feeds retained: 165
 
 Roku
 ----
-Raw channels: 263
+Raw channels: 267
 Non-English filtered: 16
-English candidates: 247
-New unique channels added: 144
-Alternate feeds retained: 103
+English candidates: 251
+New unique channels added: 156
+Alternate feeds retained: 95
 
 Tubi
 ----
-Raw channels: 276
+Raw channels: 177
 Non-English filtered: 3
-English candidates: 273
-New unique channels added: 106
-Alternate feeds retained: 167
+English candidates: 174
+New unique channels added: 50
+Alternate feeds retained: 124
 
 Plex
 ----
 Raw channels: 703
 Non-English filtered: 19
 English candidates: 684
-New unique channels added: 322
-Alternate feeds retained: 362
+New unique channels added: 323
+Alternate feeds retained: 361
 
 ================================================================
 LANGUAGE FILTER SUMMARY
 ================================================================
 
-Total non-English entries filtered: 86
+Total non-English entries filtered: 120
 
-Samsung: 7
-  FILTERED: AMC en Español [Anthology] because name 'AMC en Español'
-  FILTERED: CG MMA En Español [Entertainment] because name 'CG MMA En Español'
-  FILTERED: CJ ENM K-Novelas en Espanol [Drama] because name 'CJ ENM K-Novelas en Espanol'
-  FILTERED: Nick en Español [Kids] because name 'Nick en Español'
-  FILTERED: Noticias Telemundo Ahora [News] because name 'Noticias Telemundo Ahora'
-  FILTERED: Novelas Turcas [Romance] because name 'Novelas Turcas'
-  FILTERED: ViX Novelas de romance [Drama] because name 'ViX Novelas de romance'
+Samsung: 41
+  FILTERED: 40 y 20 [Latino] because category 'Latino'
+  FILTERED: AMC en Español [Latino] because category 'Latino'
+  FILTERED: Angelique [Latino] because category 'Latino'
+  FILTERED: beIN Sports XTRA ñ [Latino] because category 'Latino'
+  FILTERED: Canal ViX [Latino] because category 'Latino'
+  FILTERED: Canela.TV [Latino] because category 'Latino'
+  FILTERED: CG MMA En Español [Latino] because category 'Latino'
+  FILTERED: Cine de Oro [Latino] because category 'Latino'
+  FILTERED: Cine Retro [Latino] because category 'Latino'
+  FILTERED: Cine Romantico [Latino] because category 'Latino'
+  FILTERED: CJ ENM K-Novelas en Espanol [Latino] because category 'Latino'
+  FILTERED: Como Dice el Dicho [Latino] because category 'Latino'
+  FILTERED: Curiosity Animales [Latino] because category 'Latino'
+  FILTERED: Curiosity Explora [Latino] because category 'Latino'
+  FILTERED: Curiosity Motores [Latino] because category 'Latino'
+  FILTERED: Dramon [Latino] because category 'Latino'
+  FILTERED: El Señor de los Cielos [Latino] because category 'Latino'
+  FILTERED: Escape Perfecto [Latino] because category 'Latino'
+  FILTERED: Estrella Games [Latino] because category 'Latino'
+  FILTERED: Estrella News [Latino] because category 'Latino'
 
 Pluto: 41
   FILTERED: Acapulco Shore [En Español] because category 'En Español'
@@ -129,62 +142,62 @@ Plex: 19
 MASTER PLAYLIST SUMMARY
 ================================================================
 
-Total upstream entries: 2523
-Non-English entries filtered: 86
-Final unique English-focused channels: 1638
-Alternate feeds retained: 798
-Channels with fallback feeds: 539
+Total upstream entries: 2428
+Non-English entries filtered: 120
+Final unique English-focused channels: 1562
+Alternate feeds retained: 745
+Channels with fallback feeds: 491
 Known-dead primaries promoted: 0
 Known-dead channels removed: 1
 
 Primary channels by source:
-  Samsung: 807
+  Samsung: 774
   Pluto: 260
-  Roku: 143
-  Tubi: 106
-  Plex: 322
+  Roku: 155
+  Tubi: 50
+  Plex: 323
 
 Top categories:
-  United States: 322
-  News: 192
-  Entertainment: 131
-  Fast Tubi: 106
-  Drama: 87
-  Comedy: 70
-  Reality: 65
-  Sports: 61
-  Music: 58
-  TV & Entertainment: 51
-  Documentary: 46
-  Crime: 45
-  Action: 33
-  Movies: 32
-  Kids: 31
+  United States: 323
+  News: 168
+  Comedy: 64
+  TV & Entertainment: 58
+  Kids: 55
+  Music: 54
+  Sports & Outdoors: 53
+  Movies: 51
+  Fast Tubi: 50
+  Crime: 46
+  Action & Drama: 43
+  Drama: 42
+  Home & Food: 41
+  Sports: 36
+  Reality TV: 34
+  Entertainment: 30
+  Lifestyle & Pop Culture: 28
+  Nature, History & Science: 28
+  Reality: 26
+  News & Opinion: 23
   Classic TV: 21
+  Reality Competition: 20
+  Sci-Fi & Horror: 19
+  Ambiance: 18
   Weather: 18
   Home + Food: 17
   Sci-Fi: 16
-  Cooking: 14
-  Animals: 11
+  Anime & Gaming: 14
+  Motor Sports: 14
+  Western & Classic TV: 14
+  Game Shows: 11
   True Crime: 11
   Daytime + Game Shows: 11
-  Adventure: 10
   History + Science: 10
-  Sitcom: 8
-  Anime: 8
+  Documentary: 9
   Westerns: 8
   Music Videos: 8
-  TV Plus: 6
+  Anime: 7
   Competition Reality: 6
-  Romance: 5
-  Talk: 5
-  History: 5
-  Football: 5
-  Animated: 5
   News + Opinion: 5
-  Season's Greetings: 5
-  Community: 4
-  Soccer: 4
 
 ================================================================
 SERVER-SIDE VALIDATION SAMPLE
@@ -195,33 +208,33 @@ Server validation is health checking only.
 Chrome/hls.js failure does NOT automatically exclude a channel.
 
 Samples tested: 60
-Server pass: 18
+Server pass: 23
 Server warning: 0
-Server fail: 42
+Server fail: 37
 
 [server-pass] Samsung - 10 TAMPA BAY
   Manifest reachable and appears to be HLS
-[server-pass] Samsung - batteryPOP
+[server-pass] Samsung - Barney and Friends
   Manifest reachable and appears to be HLS
-[server-pass] Samsung - Christmas Vibes
+[server-pass] Samsung - CHGO Sports
   Manifest reachable and appears to be HLS
-[server-pass] Samsung - Escape Perfecto
+[server-pass] Samsung - Family Feud Classic
   Manifest reachable and appears to be HLS
-[server-pass] Samsung - Hawaii News Now
+[server-pass] Samsung - Holiday Fireplace Vibes
   Manifest reachable and appears to be HLS
-[server-fail] Samsung - KTVH News Helena
+[server-pass] Samsung - Law & Crime
+  Manifest reachable and appears to be HLS
+[server-fail] Samsung - NBC Connecticut News
   HTTP 429
-[server-fail] Samsung - Nashville
-  HTTP 429
-[server-fail] Samsung - Rebelde
+[server-fail] Samsung - Rev and Roll
   HTTP 429
 [server-fail] Samsung - Swamp People
   HTTP 429
 [server-fail] Samsung - Untold Stories of the ER
   HTTP 429
-[server-fail] Samsung - WN Boston
+[server-fail] Samsung - WN Chicago
   HTTP 429
-[server-fail] Samsung - ¿Qué Culpa Tiene Fatmagül?
+[server-fail] Samsung - ZooMoo
   HTTP 429
 [server-fail] Pluto - 00s Replay
   HTTP 429
@@ -247,59 +260,59 @@ Server fail: 42
   HTTP 429
 [server-fail] Pluto - iCarly TV
   HTTP 429
-[server-fail] Roku - Love Nature English
+[server-fail] Roku - Curiosity Explora
   HTTP 429
 [server-fail] Roku - Caracol Mix
   HTTP 429
-[server-fail] Roku - Archivos Forenses
+[server-fail] Roku - Crímenes verdaderos
   HTTP 429
-[server-fail] Roku - Nature Moments
+[server-fail] Roku - TruBlu Crime Channel
   HTTP 429
-[server-fail] Roku - Mi Miedo Canal
+[server-fail] Roku - Scares by Shudder
   HTTP 429
 [server-fail] Roku - WSMV 4 News
   HTTP 429
-[server-fail] Roku - FreeTV Asia
+[server-fail] Roku - FUEL TV
   HTTP 429
-[server-fail] Roku - ViX Lo Mejor de Liga MX
+[server-fail] Roku - AYM Sports 3 USA
   HTTP 429
-[server-fail] Roku - FGTeeV
+[server-fail] Roku - FilmRise British TV
   HTTP 429
-[server-fail] Roku - JoySauce Network
+[server-fail] Roku - Latinus
   HTTP 429
-[server-fail] Roku - Stingray Stargaze
+[server-fail] Roku - Stingray Zen Life
   HTTP 429
 [server-fail] Roku - Zona Investigación
   HTTP 429
 [server-fail] Tubi - ACCDN
   HTTP 403
+[server-fail] Tubi - Cine EstrellaTV
+  HTTP 403
 [server-fail] Tubi - Deal or No Deal USA
   HTTP 403
-[server-pass] Tubi - FOX Sports on Tubi
+[server-pass] Tubi - Family Unscripted
   Manifest reachable and appears to be HLS
-[server-fail] Tubi - KARE Minneapolis 11
+[server-fail] Tubi - Garden with Monty Don
   HTTP 403
-[server-fail] Tubi - KIVI Idaho News 6 Boise
+[server-pass] Tubi - HBO Boxing
+  Manifest reachable and appears to be HLS
+[server-fail] Tubi - KGW Portland 8
   HTTP 403
-[server-fail] Tubi - KSHB Kansas City 41
+[server-pass] Tubi - MADtv
+  Manifest reachable and appears to be HLS
+[server-fail] Tubi - Real Madrid
   HTTP 403
-[server-fail] Tubi - Paternity Court by MGM
+[server-fail] Tubi - The Breakfast Club on iHeartRadio
   HTTP 403
-[server-fail] Tubi - theGrio
-  HTTP 403
-[server-fail] Tubi - WDSU Very New Orleans 6
-  HTTP 403
-[server-fail] Tubi - WLEX LEX18 News Lexington
-  HTTP 403
-[server-fail] Tubi - WTAE Very Pittsburgh 4
-  HTTP 403
-[server-fail] Tubi - WYFF Very S. Carolina 4
-  HTTP 403
+[server-pass] Tubi - Travel + Adventure
+  Manifest reachable and appears to be HLS
+[server-pass] Tubi - Welcome Home
+  Manifest reachable and appears to be HLS
 [server-pass] Plex - 123GO!
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Bizaar
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Court TV Legendary Trials
+[server-pass] Plex - Creator TV
   Manifest reachable and appears to be HLS
 [server-pass] Plex - FEVA TV
   Manifest reachable and appears to be HLS
@@ -307,15 +320,15 @@ Server fail: 42
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Journy
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Mera Mera TV
+[server-pass] Plex - Metal.Rocks
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Outside
+[server-pass] Plex - Pac-12 Insider
   Manifest reachable and appears to be HLS
-[server-pass] Plex - Scandal
+[server-pass] Plex - Scream Factory TV
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Telemundo al Dia
   Manifest reachable and appears to be HLS
-[server-pass] Plex - TRACE Urban
+[server-pass] Plex - Trailers From Hell
   Manifest reachable and appears to be HLS
 [server-pass] Plex - Éxitos del Momento
   Manifest reachable and appears to be HLS
@@ -325,126 +338,51 @@ V4 NORMALIZED CATEGORY SUMMARY
 ================================================================
 
 Display taxonomy: 21 CarPlay categories
-Channels categorized: 1638
+Channels categorized: 1562
 Generic categories recovered from fallback metadata: 0
 United States display category: 0
 
-  News: 229
-  Local News: 9
-  Sports: 116
-  Movies: 57
-  TV: 301
-  Comedy: 78
-  Crime: 76
-  Reality: 87
-  Classics: 29
-  Sci-Fi & Horror: 40
-  Kids: 47
-  Music: 91
-  Food & Home: 47
-  Lifestyle: 16
-  Nature & Travel: 31
-  History & Science: 32
-  Documentary: 48
-  Anime: 13
-  Game Shows: 16
-  Westerns: 13
-  Other: 262
+  News: 221
+  Local News: 2
+  Sports: 144
+  Movies: 74
+  TV: 200
+  Comedy: 69
+  Crime: 73
+  Reality: 100
+  Classics: 43
+  Sci-Fi & Horror: 56
+  Kids: 69
+  Music: 86
+  Food & Home: 76
+  Lifestyle: 60
+  Nature & Travel: 19
+  History & Science: 55
+  Documentary: 10
+  Anime: 22
+  Game Shows: 27
+  Westerns: 12
+  Other: 144
 
 ================================================================
 V4 OTHER CHANNEL AUDIT
 ================================================================
 
-Unresolved Other channels: 262
+Unresolved Other channels: 144
 Remaining entries are intentionally left unresolved rather than forcing a low-confidence category.
 
-  50 Cent Action | source=Samsung | original=Action | useful=Action
-  ACC Digital Network | source=Samsung | original=Basketball | useful=Basketball
-  According to Jim | source=Samsung | original=Sitcom | useful=Sitcom
   Alfred Hitchcock Presents | source=Samsung | original=Anthology | useful=Anthology
-  ALL ACTION | source=Samsung | original=Action | useful=Action
-  Amazon Live | source=Samsung | original=Fashion | useful=Fashion
-  American Ninja Warrior | source=Samsung | original=Action | useful=Action
-  Ancient Aliens | source=Samsung | original=TV Plus | useful=TV Plus
-  Anger Management | source=Samsung | original=Sitcom | useful=Sitcom
-  Antiques Roadshow UK | source=Samsung | original=Art | useful=Art
-  Are We There Yet? | source=Samsung | original=Sitcom | useful=Sitcom
-  Ax Men | source=Samsung | original=Adventure | useful=Adventure
-  Baywatch | source=Samsung | original=Action | useful=Action
-  Billiard TV | source=Samsung | original=Billiards | useful=Billiards
-  BizaarTV | source=Samsung | original=Action | useful=Action
-  Bounce XL | source=Samsung | original=Sitcom | useful=Sitcom
-  Canela.TV | source=Samsung | original=Action | useful=Action
   Caso Cerrado | source=Samsung | original=Community | useful=Community
   Chicago Med | source=Samsung | original=Action | useful=Action
-  Confess by Nosey | source=Samsung | original=Talk | useful=Talk
-  CraftsyTV | source=Samsung | original=Art | useful=Art
-  Deal Zone | source=Samsung | original=History | useful=History
-  Dinos 24/7 | source=Samsung | original=History | useful=History
-  Discovery Turbo TV | source=Samsung | original=Auto | useful=Auto
-  DP World Tour | source=Samsung | original=Golf | useful=Golf
-  Dr. Phil Envoy | source=Samsung | original=Talk | useful=Talk
-  Dungeons & Dragons: Adventures | source=Samsung | original=Action | useful=Action
-  Ebony TV by Lionsgate | source=Samsung | original=Action | useful=Action
-  El Señor de los Cielos | source=Samsung | original=Adventure | useful=Adventure
-  Field & Stream | source=Samsung | original=Outdoors | useful=Outdoors
-  GolfPass | source=Samsung | original=Golf | useful=Golf
-  Grjngo | source=Samsung | original=Action | useful=Action
-  Gusto TV | source=Samsung | original=Anthology | useful=Anthology
-  HSN | source=Samsung | original=Shopping | useful=Shopping
-  InWonder | source=Samsung | original=History | useful=History
-  ION | source=Samsung | original=Action | useful=Action
-  Johnny Test | source=Samsung | original=Action | useful=Action
   Lassie | source=Samsung | original=Adventure | useful=Adventure
-  Life Below Zero | source=Samsung | original=Adventure | useful=Adventure
-  Localish | source=Samsung | original=Community | useful=Community
-  Loupe 4K | source=Samsung | original=Concert | useful=Concert
-  Mark Rober TV | source=Samsung | original=Education | useful=Education
-  Mayday: Air Disaster | source=Samsung | original=Science | useful=Science
-  Midnight Pulp | source=Samsung | original=Fantasy | useful=Fantasy
-  MiLB | source=Samsung | original=Baseball | useful=Baseball
-  MrBeast | source=Samsung | original=Action | useful=Action
-  MSG SportsZone | source=Samsung | original=Interview | useful=Interview
   My Little Pony | source=Samsung | original=Adventure | useful=Adventure
-  Naruto | source=Samsung | original=Action | useful=Action
-  Nash Bridges | source=Samsung | original=Action | useful=Action
-  National Lampoon | source=Samsung | original=Action | useful=Action
-  NHRA TV | source=Samsung | original=Community | useful=Community
-  Nosey | source=Samsung | original=Talk | useful=Talk
-  Perform | source=Samsung | original=Dance | useful=Dance
-  PickleballTV | source=Samsung | original=Pickleball | useful=Pickleball
-  Pluto TV Fantastic | source=Samsung | original=Science fiction | useful=Science fiction
-  Pokémon | source=Samsung | original=Action | useful=Action
   Power Rangers | source=Samsung | original=Action | useful=Action
-  QVC | source=Samsung | original=Fashion | useful=Fashion
-  RACER Select | source=Samsung | original=Auto | useful=Auto
-  RetroCrush | source=Samsung | original=Action | useful=Action
-  Revry | source=Samsung | original=Lgbt | useful=Lgbt
-  RugbyPass TV | source=Samsung | original=Olympics | useful=Olympics
-  Sailor Moon | source=Samsung | original=Action | useful=Action
-  Sensical Jr | source=Samsung | original=Adventure | useful=Adventure
-  Shades of Black | source=Samsung | original=Action | useful=Action
-  Shout! TV | source=Samsung | original=Sitcom | useful=Sitcom
-  Strawberry Shortcake | source=Samsung | original=Fantasy | useful=Fantasy
-  The Amazing Race | source=Samsung | original=Action | useful=Action
-  The Bob Ross Channel | source=Samsung | original=Art | useful=Art
-  The Conners | source=Samsung | original=Sitcom | useful=Sitcom
-  The First | source=Samsung | original=Talk | useful=Talk
-  This Old House | source=Samsung | original=Hobbies | useful=Hobbies
-  This Old House Makers | source=Samsung | original=Hobbies | useful=Hobbies
-  Tiny House Nation | source=Samsung | original=Hobbies | useful=Hobbies
-  Top Gear | source=Samsung | original=Auto | useful=Auto
-  Torque | source=Samsung | original=Auto | useful=Auto
   Transformers | source=Samsung | original=Action | useful=Action
-  UEFA Champions League | source=Samsung | original=Soccer | useful=Soccer
-  Van Helsing | source=Samsung | original=TV Plus | useful=TV Plus
-  World’s Most Evil Killers | source=Samsung | original=Action | useful=Action
-  Xplore | source=Samsung | original=Family | useful=Family
-  Yu-Gi-Oh | source=Samsung | original=Action | useful=Action
   Crackling Fireplace | source=Pluto | original=Season's Greetings | useful=Season's Greetings
   Festive Fireplace | source=Pluto | original=Season's Greetings | useful=Season's Greetings
   Places & Spaces | source=Pluto | original=Season's Greetings | useful=Season's Greetings
   Pluto TV Mistletoe | source=Pluto | original=Season's Greetings | useful=Season's Greetings
+  25 Words or Less | source=Roku | original=Game Show | useful=Game Show
   Lionsgate Holiday Collection | source=Roku | original=Holiday | useful=Holiday
   ACCDN | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Chasing Criminals | source=Tubi | original=Fast Tubi | useful=Fast Tubi
@@ -452,69 +390,25 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   Cine EstrellaTV | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Def Jam | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Family Unscripted | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  FOX 2 Detroit | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  FOX 5 Atlanta | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Ghosts are Real | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Hersphere | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   In the Garage | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Jesser | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Jubilee | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KARE Minneapolis 11 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KCCI Very Iowa Des Moines 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KCRA Very Sacramento 3 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KGTV San Diego ABC10 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   KGW Portland 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KHBS Very Arkansas 40 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KHOU Houston 11 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   KING Seattle 5 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KMBC Very Kansas City 9 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KNXV Arizona ABC15 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KOCO Very Oklahoma 5 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KRIS6 Corpus Christi | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KSBW Very Monterey 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KSDK St. Louis 5 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KSHB Kansas City 41 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KUSA 9NEWS | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  KXTV Sacramento ABC10 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Love & Marriage | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Lucha Plus | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   MADtv | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   NASCAR | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  NBC 26 WGBA Green Bay | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Real Madrid | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   Sweet Escapes | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  Tampa Bay 28 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   The Breakfast Club on iHeartRadio | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   The FBI Files | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   The Johnny Carson Show | source=Tubi | original=Fast Tubi | useful=Fast Tubi
+  The Masked Singer | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   theGrio | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   UEFA.tv | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WAPT Very Jackson 16 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WBAL Very Baltimore 11 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WBNS Columbus 10 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WDSU Very New Orleans 6 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WESH Very Orlando 2 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WFAA Dallas–Fort Worth 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WFMY Greensboro 2 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WGAL Very Lancaster 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WJCL Very Savannah 22 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WKYC Cleveland 3 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WLKY Very Louisville 32 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WLWT Very Cincinnati 5 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WMOR Very Tampa Bay 32 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WMTW Very Maine 8 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WMUR Very New Hampshire 9 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WPBF Very South Florida 25 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WPTV West Palm Beach 5 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WPTZ Very Champlain 5 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WTAE Very Pittsburgh 4 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WTHR Indianapolis 13 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WTIC Hartford FOX61 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WTVF Nashville 5 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WUSA DC/MD/VA 9 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WVTM Very Alabama 13 | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WXIA 11Alive | source=Tubi | original=Fast Tubi | useful=Fast Tubi
-  WXMI FOX 17 West Michigan | source=Tubi | original=Fast Tubi | useful=Fast Tubi
   365BLK [FAST] | source=Plex | original=United States | useful=United States
   A Touch of Frost | source=Plex | original=United States | useful=United States
   AfroLandTV | source=Plex | original=United States | useful=United States
@@ -615,6 +509,7 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
   TVOne Stars & Stories | source=Plex | original=United States | useful=United States
   Vikings | source=Plex | original=United States | useful=United States
   VR+ | source=Plex | original=United States | useful=United States
+  WAPA+ | source=Plex | original=United States | useful=United States
   Wedotv Amor Piel Salvaje | source=Plex | original=United States | useful=United States
   Wonder | source=Plex | original=United States | useful=United States
   World Rally Championship | source=Plex | original=United States | useful=United States
@@ -625,43 +520,39 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
 FINAL ENGLISH-ONLY CLEANUP
 ================================================================
 
-Channels before final cleanup: 1638
-Clearly non-English channels removed: 38
-Final English-focused channels: 1600
+Channels before final cleanup: 1562
+Clearly non-English channels removed: 34
+Final English-focused channels: 1528
 
 Removed by primary source:
   Plex: 11
-  Roku: 6
-  Samsung: 19
-  Tubi: 2
+  Roku: 13
+  Samsung: 7
+  Tubi: 3
 
 Removed channels:
-  Canal ViX | source=Samsung | original=Drama
-  Canela.TV | source=Samsung | original=Action
-  Cine Romantico | source=Samsung | original=Drama
-  Estrella Games | source=Samsung | original=Entertainment
-  Estrella News | source=Samsung | original=News
-  Estrella TV | source=Samsung | original=Entertainment
-  N+ Univision 24/7 | source=Samsung | original=News
+  N+ Univision 24/7 | source=Samsung | original=News & Opinion
   N+ Univision 24/7 Los Angeles | source=Samsung | original=News
   N+ Univision 24/7 Nueva York | source=Samsung | original=News
-  Telemundo Al Día | source=Samsung | original=Reality
   Telemundo California | source=Samsung | original=Entertainment
-  Telemundo Deportes Ahora | source=Samsung | original=Soccer
   Telemundo Florida | source=Samsung | original=Entertainment
   Telemundo Noreste | source=Samsung | original=Entertainment
   Telemundo Texas | source=Samsung | original=Entertainment
-  ViX Deportes 24/7 | source=Samsung | original=Soccer
-  ViX Grandes Parejas | source=Samsung | original=Drama
-  ViX JaJaJa | source=Samsung | original=Comedy
-  ViX Villanos de Novela | source=Samsung | original=Drama
   Caracol Mix | source=Roku | original=Comedy
   ViX Cine Club | source=Roku | original=Comedy
+  Estrella News | source=Roku | original=News
+  Estrella TV | source=Roku | original=News
+  Cine Romantico | source=Roku | original=Romance
   DEPORTES ESTRELLATV | source=Roku | original=Sports
   ViX Lo Mejor de Liga MX | source=Roku | original=Sports
   Azteca Internacional | source=Roku | original=TV & Entertainment
+  Canal ViX | source=Roku | original=TV & Entertainment
   Novelísima | source=Roku | original=TV & Entertainment
+  ViX Grandes Parejas | source=Roku | original=TV & Entertainment
+  ViX Jajaja | source=Roku | original=TV & Entertainment
+  ViX Villanos de Novela | source=Roku | original=TV & Entertainment
   Cine EstrellaTV | source=Tubi | original=Fast Tubi
+  Estrella Games | source=Tubi | original=Fast Tubi
   Lucha Plus | source=Tubi | original=Fast Tubi
   Azteca Deportes Network | source=Plex | original=United States
   Canela.TV Clásicos | source=Plex | original=United States
@@ -687,17 +578,17 @@ Custom channels added: 1
 EPG / NOW PLAYING SUMMARY
 ================================================================
 
-Master channels: 1601
-Channels with guide data: 1600
+Master channels: 1529
+Channels with guide data: 1528
 Channels without guide data: 1
-Channels using fallback-provider guide identity: 1
+Channels using fallback-provider guide identity: 0
 Guide window: 3 hours past through 36 hours future
 
-Samsung: 789/789 IDs matched; 37876 programmes
-Pluto: 425/425 IDs matched; 8788 programmes
-Roku: 231/232 IDs matched; 11505 programmes
-Tubi: 268/268 IDs matched; 12011 programmes
-Plex: 667/667 IDs matched; 24437 programmes
+Samsung: 767/767 IDs matched; 36883 programmes
+Pluto: 425/425 IDs matched; 8818 programmes
+Roku: 236/236 IDs matched; 11973 programmes
+Tubi: 169/169 IDs matched; 8152 programmes
+Plex: 667/667 IDs matched; 24778 programmes
 
 Sample channels without guide data:
   Schwab Network
