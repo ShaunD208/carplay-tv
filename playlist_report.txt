@@ -14,19 +14,19 @@ Alternate feeds retained: 0
 
 Pluto TV
 --------
-Raw channels: 463
-Non-English filtered: 41
-English candidates: 422
-New unique channels added: 260
-Alternate feeds retained: 162
+Raw channels: 457
+Non-English filtered: 39
+English candidates: 418
+New unique channels added: 255
+Alternate feeds retained: 163
 
 Roku
 ----
 Raw channels: 267
 Non-English filtered: 16
 English candidates: 251
-New unique channels added: 158
-Alternate feeds retained: 93
+New unique channels added: 160
+Alternate feeds retained: 91
 
 ERROR downloading Tubi: HTTP Error 404: Not Found
 
@@ -42,7 +42,7 @@ Alternate feeds retained: 337
 LANGUAGE FILTER SUMMARY
 ================================================================
 
-Total non-English entries filtered: 117
+Total non-English entries filtered: 115
 
 Samsung: 41
   FILTERED: 40 y 20 [Latino] because category 'Latino'
@@ -66,7 +66,7 @@ Samsung: 41
   FILTERED: Estrella Games [Latino] because category 'Latino'
   FILTERED: Estrella News [Latino] because category 'Latino'
 
-Pluto: 41
+Pluto: 39
   FILTERED: Acapulco Shore [En Español] because category 'En Español'
   FILTERED: CBS en español [En Español] because category 'En Español'
   FILTERED: CNN Noticias [En Español] because category 'En Español'
@@ -133,62 +133,62 @@ Plex: 19
 MASTER PLAYLIST SUMMARY
 ================================================================
 
-Total upstream entries: 2243
-Non-English entries filtered: 117
-Final unique English-focused channels: 1533
-Alternate feeds retained: 592
+Total upstream entries: 2237
+Non-English entries filtered: 115
+Final unique English-focused channels: 1530
+Alternate feeds retained: 591
 Channels with fallback feeds: 438
 Known-dead primaries promoted: 0
 Known-dead channels removed: 1
 
 Primary channels by source:
   Samsung: 769
-  Pluto: 260
-  Roku: 157
+  Pluto: 255
+  Roku: 159
   Tubi: 0
   Plex: 347
 
 Top categories:
   United States: 347
-  News: 165
-  Comedy: 63
+  News: 162
+  Comedy: 65
   TV & Entertainment: 58
   Kids: 55
   Music: 54
   Sports & Outdoors: 52
-  Movies: 51
-  Crime: 47
+  Movies: 50
+  Crime: 46
   Action & Drama: 43
-  Drama: 42
   Home & Food: 41
-  Sports: 39
+  Drama: 41
+  Sports: 37
   Reality TV: 34
-  Entertainment: 31
+  Entertainment: 32
   Lifestyle & Pop Culture: 28
-  Reality: 28
   Nature, History & Science: 28
+  Reality: 27
   News & Opinion: 23
-  Classic TV: 21
+  Classic TV: 20
   Sci-Fi & Horror: 19
   Reality Competition: 19
   Ambiance: 18
   Weather: 18
   Home + Food: 17
-  Sci-Fi: 16
+  Sci-Fi: 15
   Anime & Gaming: 14
   Motor Sports: 14
   Western & Classic TV: 14
   Game Shows: 11
   True Crime: 11
+  Documentary: 10
   History + Science: 10
   Daytime + Game Shows: 10
-  Documentary: 8
   Westerns: 8
   Music Videos: 8
   Anime: 7
   Competition Reality: 6
   News + Opinion: 5
-  Season's Greetings: 5
+  Community: 4
 
 ================================================================
 SERVER-SIDE VALIDATION SAMPLE
@@ -229,15 +229,15 @@ Server fail: 31
   HTTP 429
 [server-fail] Pluto - 00s Replay
   HTTP 429
-[server-fail] Pluto - Bar Rescue
+[server-fail] Pluto - BET Visionaries
   HTTP 429
-[server-fail] Pluto - CW Presents WWE NXT
+[server-fail] Pluto - CSI: NY
   HTTP 429
-[server-fail] Pluto - Dora TV
+[server-fail] Pluto - Doctor Who Classic
   HTTP 429
-[server-fail] Pluto - Hit Sitcoms
+[server-fail] Pluto - Highway to Heaven
   HTTP 429
-[server-fail] Pluto - Matlock
+[server-fail] Pluto - MTV Spankin' New
   HTTP 429
 [server-fail] Pluto - Paramount+ Picks
   HTTP 429
@@ -247,7 +247,7 @@ Server fail: 31
   HTTP 429
 [server-fail] Pluto - Survive or Die
   HTTP 429
-[server-fail] Pluto - Tony Robbins Network
+[server-fail] Pluto - Top Rank Classics
   HTTP 429
 [server-fail] Pluto - iCarly TV
   HTTP 429
@@ -255,11 +255,11 @@ Server fail: 31
   HTTP 429
 [server-fail] Roku - Caracol Mix
   HTTP 429
-[server-fail] Roku - Crímenes verdaderos
+[server-fail] Roku - FilmRise Mysteries
   HTTP 429
 [server-fail] Roku - Space Live
   HTTP 429
-[server-fail] Roku - Dreamfair
+[server-fail] Roku - Scares by Shudder
   HTTP 429
 [server-fail] Roku - Like Nastya
   HTTP 429
@@ -269,7 +269,7 @@ Server fail: 31
   HTTP 429
 [server-fail] Roku - FGTeeV
   HTTP 429
-[server-fail] Roku - Latinus
+[server-fail] Roku - JoySauce Network
   HTTP 429
 [server-fail] Roku - Stingray Zen Life
   HTTP 429
@@ -305,27 +305,27 @@ V4 NORMALIZED CATEGORY SUMMARY
 ================================================================
 
 Display taxonomy: 21 CarPlay categories
-Channels categorized: 1533
+Channels categorized: 1530
 Generic categories recovered from fallback metadata: 0
 United States display category: 0
 
-  News: 217
-  Local News: 3
-  Sports: 141
-  Movies: 72
-  TV: 201
-  Comedy: 68
-  Crime: 72
-  Reality: 100
-  Classics: 42
-  Sci-Fi & Horror: 56
+  News: 215
+  Local News: 2
+  Sports: 139
+  Movies: 71
+  TV: 202
+  Comedy: 70
+  Crime: 71
+  Reality: 99
+  Classics: 41
+  Sci-Fi & Horror: 55
   Kids: 69
   Music: 86
-  Food & Home: 75
+  Food & Home: 76
   Lifestyle: 60
-  Nature & Travel: 18
+  Nature & Travel: 19
   History & Science: 55
-  Documentary: 9
+  Documentary: 11
   Anime: 22
   Game Shows: 25
   Westerns: 12
@@ -338,17 +338,17 @@ V4 OTHER CHANNEL AUDIT
 Unresolved Other channels: 130
 Remaining entries are intentionally left unresolved rather than forcing a low-confidence category.
 
+  6abc Philadelphia | source=Samsung | original=Community | useful=Community
+  ABC7 New York | source=Samsung | original=Community | useful=Community
   Alfred Hitchcock Presents | source=Samsung | original=Anthology | useful=Anthology
   Caso Cerrado | source=Samsung | original=Community | useful=Community
   Chicago Med | source=Samsung | original=Action | useful=Action
   Lassie | source=Samsung | original=Adventure | useful=Adventure
   My Little Pony | source=Samsung | original=Adventure | useful=Adventure
   Power Rangers | source=Samsung | original=Action | useful=Action
-  Saved by the Bell | source=Samsung | original=Sitcom | useful=Sitcom
   Transformers | source=Samsung | original=Action | useful=Action
   Crackling Fireplace | source=Pluto | original=Season's Greetings | useful=Season's Greetings
   Festive Fireplace | source=Pluto | original=Season's Greetings | useful=Season's Greetings
-  Places & Spaces | source=Pluto | original=Season's Greetings | useful=Season's Greetings
   Pluto TV Mistletoe | source=Pluto | original=Season's Greetings | useful=Season's Greetings
   25 Words or Less | source=Roku | original=Game Show | useful=Game Show
   Lionsgate Holiday Collection | source=Roku | original=Holiday | useful=Holiday
@@ -473,9 +473,9 @@ Remaining entries are intentionally left unresolved rather than forcing a low-co
 FINAL ENGLISH-ONLY CLEANUP
 ================================================================
 
-Channels before final cleanup: 1533
+Channels before final cleanup: 1530
 Clearly non-English channels removed: 34
-Final English-focused channels: 1499
+Final English-focused channels: 1496
 
 Removed by primary source:
   Plex: 14
@@ -487,7 +487,7 @@ Removed channels:
   N+ Univision 24/7 Los Angeles | source=Samsung | original=News
   N+ Univision 24/7 Nueva York | source=Samsung | original=News
   Telemundo California | source=Samsung | original=Entertainment
-  Telemundo Florida | source=Samsung | original=News
+  Telemundo Florida | source=Samsung | original=Entertainment
   Telemundo Noreste | source=Samsung | original=Entertainment
   Telemundo Texas | source=Samsung | original=Entertainment
   Caracol Mix | source=Roku | original=Comedy
@@ -530,16 +530,16 @@ Custom channels added: 1
 EPG / NOW PLAYING SUMMARY
 ================================================================
 
-Master channels: 1500
-Channels with guide data: 1499
+Master channels: 1497
+Channels with guide data: 1496
 Channels without guide data: 1
-Channels using fallback-provider guide identity: 1
+Channels using fallback-provider guide identity: 0
 Guide window: 3 hours past through 36 hours future
 
-Samsung: 762/762 IDs matched; 36541 programmes
-Pluto: 422/422 IDs matched; 8743 programmes
-Roku: 235/236 IDs matched; 11749 programmes
-Plex: 667/667 IDs matched; 23902 programmes
+Samsung: 762/762 IDs matched; 36406 programmes
+Pluto: 418/418 IDs matched; 8418 programmes
+Roku: 236/236 IDs matched; 11905 programmes
+Plex: 667/667 IDs matched; 24621 programmes
 
 Sample channels without guide data:
   Schwab Network
